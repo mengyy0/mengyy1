@@ -1,0 +1,7 @@
+wechat:
+  appid: wx0ca99a203b1e9943
+  mchId: 1561414331
+  notifyUrl: http://192.168.150.101:8080/wechat/notify
+  privateKey:
+  merchantSerialNumber:
+  apiV3Key:

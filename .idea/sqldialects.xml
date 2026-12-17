@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/../../BaiduNetdiskDownload/hh/云岚到家/第五章 优惠券/jzo2o-market-init.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/../../BaiduNetdiskDownload/hh/云岚到家/第四章 预约下单及支付退款/支付/jzo2o-trade.sql" dialect="MySQL" />
+  </component>
+</project>

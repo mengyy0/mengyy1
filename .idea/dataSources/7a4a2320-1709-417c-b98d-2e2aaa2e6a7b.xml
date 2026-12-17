@@ -1,0 +1,4885 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataSource name="@192.168.150.101">
+  <database-model serializer="dbm" dbms="MYSQL" family-id="MYSQL" format-version="4.55">
+    <root id="1">
+      <DefaultAuthPlugin>caching_sha2_password</DefaultAuthPlugin>
+      <DefaultCasing>exact</DefaultCasing>
+      <DefaultEngine>InnoDB</DefaultEngine>
+      <DefaultTmpEngine>InnoDB</DefaultTmpEngine>
+      <Grants>|root||root||ALTER|G
+|root||root|localhost|ALTER|G
+|root||root||ALTER ROUTINE|G
+|root||root|localhost|ALTER ROUTINE|G
+|root||root||APPLICATION_PASSWORD_ADMIN|G
+|root||root|localhost|APPLICATION_PASSWORD_ADMIN|G
+|root||root||AUDIT_ADMIN|G
+|root||root|localhost|AUDIT_ADMIN|G
+|root||root||AUTHENTICATION_POLICY_ADMIN|G
+|root||root|localhost|AUTHENTICATION_POLICY_ADMIN|G
+|root||mysql.session|localhost|BACKUP_ADMIN|G
+|root||root||BACKUP_ADMIN|G
+|root||root|localhost|BACKUP_ADMIN|G
+|root||root||BINLOG_ADMIN|G
+|root||root|localhost|BINLOG_ADMIN|G
+|root||root||BINLOG_ENCRYPTION_ADMIN|G
+|root||root|localhost|BINLOG_ENCRYPTION_ADMIN|G
+|root||mysql.session|localhost|CLONE_ADMIN|G
+|root||root||CLONE_ADMIN|G
+|root||root|localhost|CLONE_ADMIN|G
+|root||mysql.session|localhost|CONNECTION_ADMIN|G
+|root||root||CONNECTION_ADMIN|G
+|root||root|localhost|CONNECTION_ADMIN|G
+|root||root||CREATE|G
+|root||root|localhost|CREATE|G
+|root||root||CREATE ROLE|G
+|root||root|localhost|CREATE ROLE|G
+|root||root||CREATE ROUTINE|G
+|root||root|localhost|CREATE ROUTINE|G
+|root||root||CREATE TABLESPACE|G
+|root||root|localhost|CREATE TABLESPACE|G
+|root||root||CREATE TEMPORARY TABLES|G
+|root||root|localhost|CREATE TEMPORARY TABLES|G
+|root||root||CREATE USER|G
+|root||root|localhost|CREATE USER|G
+|root||root||CREATE VIEW|G
+|root||root|localhost|CREATE VIEW|G
+|root||root||DELETE|G
+|root||root|localhost|DELETE|G
+|root||root||DROP|G
+|root||root|localhost|DROP|G
+|root||root||DROP ROLE|G
+|root||root|localhost|DROP ROLE|G
+|root||root||ENCRYPTION_KEY_ADMIN|G
+|root||root|localhost|ENCRYPTION_KEY_ADMIN|G
+|root||root||EVENT|G
+|root||root|localhost|EVENT|G
+|root||root||EXECUTE|G
+|root||root|localhost|EXECUTE|G
+|root||root||FILE|G
+|root||root|localhost|FILE|G
+|root||root||FLUSH_OPTIMIZER_COSTS|G
+|root||root|localhost|FLUSH_OPTIMIZER_COSTS|G
+|root||root||FLUSH_STATUS|G
+|root||root|localhost|FLUSH_STATUS|G
+|root||root||FLUSH_TABLES|G
+|root||root|localhost|FLUSH_TABLES|G
+|root||root||FLUSH_USER_RESOURCES|G
+|root||root|localhost|FLUSH_USER_RESOURCES|G
+|root||root||GROUP_REPLICATION_ADMIN|G
+|root||root|localhost|GROUP_REPLICATION_ADMIN|G
+|root||root||GROUP_REPLICATION_STREAM|G
+|root||root|localhost|GROUP_REPLICATION_STREAM|G
+|root||root||INDEX|G
+|root||root|localhost|INDEX|G
+|root||root||INNODB_REDO_LOG_ARCHIVE|G
+|root||root|localhost|INNODB_REDO_LOG_ARCHIVE|G
+|root||root||INNODB_REDO_LOG_ENABLE|G
+|root||root|localhost|INNODB_REDO_LOG_ENABLE|G
+|root||root||INSERT|G
+|root||root|localhost|INSERT|G
+|root||root||LOCK TABLES|G
+|root||root|localhost|LOCK TABLES|G
+|root||root||PASSWORDLESS_USER_ADMIN|G
+|root||root|localhost|PASSWORDLESS_USER_ADMIN|G
+|root||mysql.session|localhost|PERSIST_RO_VARIABLES_ADMIN|G
+|root||root||PERSIST_RO_VARIABLES_ADMIN|G
+|root||root|localhost|PERSIST_RO_VARIABLES_ADMIN|G
+|root||root||PROCESS|G
+|root||root|localhost|PROCESS|G
+|root||root||REFERENCES|G
+|root||root|localhost|REFERENCES|G
+|root||root||RELOAD|G
+|root||root|localhost|RELOAD|G
+|root||root||REPLICATION CLIENT|G
+|root||root|localhost|REPLICATION CLIENT|G
+|root||root||REPLICATION SLAVE|G
+|root||root|localhost|REPLICATION SLAVE|G
+|root||root||REPLICATION_APPLIER|G
+|root||root|localhost|REPLICATION_APPLIER|G
+|root||root||REPLICATION_SLAVE_ADMIN|G
+|root||root|localhost|REPLICATION_SLAVE_ADMIN|G
+|root||root||RESOURCE_GROUP_ADMIN|G
+|root||root|localhost|RESOURCE_GROUP_ADMIN|G
+|root||root||RESOURCE_GROUP_USER|G
+|root||root|localhost|RESOURCE_GROUP_USER|G
+|root||root||ROLE_ADMIN|G
+|root||root|localhost|ROLE_ADMIN|G
+|root||mysql.infoschema|localhost|SELECT|G
+|root||root||SELECT|G
+|root||root|localhost|SELECT|G
+|root||root||SERVICE_CONNECTION_ADMIN|G
+|root||root|localhost|SERVICE_CONNECTION_ADMIN|G
+|root||mysql.session|localhost|SESSION_VARIABLES_ADMIN|G
+|root||root||SESSION_VARIABLES_ADMIN|G
+|root||root|localhost|SESSION_VARIABLES_ADMIN|G
+|root||root||SET_USER_ID|G
+|root||root|localhost|SET_USER_ID|G
+|root||root||SHOW DATABASES|G
+|root||root|localhost|SHOW DATABASES|G
+|root||root||SHOW VIEW|G
+|root||root|localhost|SHOW VIEW|G
+|root||root||SHOW_ROUTINE|G
+|root||root|localhost|SHOW_ROUTINE|G
+|root||mysql.session|localhost|SHUTDOWN|G
+|root||root||SHUTDOWN|G
+|root||root|localhost|SHUTDOWN|G
+|root||mysql.session|localhost|SUPER|G
+|root||root||SUPER|G
+|root||root|localhost|SUPER|G
+|root||mysql.infoschema|localhost|SYSTEM_USER|G
+|root||mysql.session|localhost|SYSTEM_USER|G
+|root||mysql.sys|localhost|SYSTEM_USER|G
+|root||root||SYSTEM_USER|G
+|root||root|localhost|SYSTEM_USER|G
+|root||mysql.session|localhost|SYSTEM_VARIABLES_ADMIN|G
+|root||root||SYSTEM_VARIABLES_ADMIN|G
+|root||root|localhost|SYSTEM_VARIABLES_ADMIN|G
+|root||root||TABLE_ENCRYPTION_ADMIN|G
+|root||root|localhost|TABLE_ENCRYPTION_ADMIN|G
+|root||root||TRIGGER|G
+|root||root|localhost|TRIGGER|G
+|root||root||UPDATE|G
+|root||root|localhost|UPDATE|G
+|root||root||XA_RECOVER_ADMIN|G
+|root||root|localhost|XA_RECOVER_ADMIN|G
+|root||root||grant option|G
+|root||root|localhost|grant option|G
+performance_schema|schema||mysql.session|localhost|SELECT|G
+sys|schema||mysql.sys|localhost|TRIGGER|G</Grants>
+      <ServerVersion>8.0.27</ServerVersion>
+    </root>
+    <collation id="2" parent="1" name="armscii8_bin">
+      <Charset>armscii8</Charset>
+    </collation>
+    <collation id="3" parent="1" name="armscii8_general_ci">
+      <Charset>armscii8</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="4" parent="1" name="ascii_bin">
+      <Charset>ascii</Charset>
+    </collation>
+    <collation id="5" parent="1" name="ascii_general_ci">
+      <Charset>ascii</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="6" parent="1" name="big5_bin">
+      <Charset>big5</Charset>
+    </collation>
+    <collation id="7" parent="1" name="big5_chinese_ci">
+      <Charset>big5</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="8" parent="1" name="binary">
+      <Charset>binary</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="9" parent="1" name="cp1250_bin">
+      <Charset>cp1250</Charset>
+    </collation>
+    <collation id="10" parent="1" name="cp1250_croatian_ci">
+      <Charset>cp1250</Charset>
+    </collation>
+    <collation id="11" parent="1" name="cp1250_czech_cs">
+      <Charset>cp1250</Charset>
+    </collation>
+    <collation id="12" parent="1" name="cp1250_general_ci">
+      <Charset>cp1250</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="13" parent="1" name="cp1250_polish_ci">
+      <Charset>cp1250</Charset>
+    </collation>
+    <collation id="14" parent="1" name="cp1251_bin">
+      <Charset>cp1251</Charset>
+    </collation>
+    <collation id="15" parent="1" name="cp1251_bulgarian_ci">
+      <Charset>cp1251</Charset>
+    </collation>
+    <collation id="16" parent="1" name="cp1251_general_ci">
+      <Charset>cp1251</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="17" parent="1" name="cp1251_general_cs">
+      <Charset>cp1251</Charset>
+    </collation>
+    <collation id="18" parent="1" name="cp1251_ukrainian_ci">
+      <Charset>cp1251</Charset>
+    </collation>
+    <collation id="19" parent="1" name="cp1256_bin">
+      <Charset>cp1256</Charset>
+    </collation>
+    <collation id="20" parent="1" name="cp1256_general_ci">
+      <Charset>cp1256</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="21" parent="1" name="cp1257_bin">
+      <Charset>cp1257</Charset>
+    </collation>
+    <collation id="22" parent="1" name="cp1257_general_ci">
+      <Charset>cp1257</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="23" parent="1" name="cp1257_lithuanian_ci">
+      <Charset>cp1257</Charset>
+    </collation>
+    <collation id="24" parent="1" name="cp850_bin">
+      <Charset>cp850</Charset>
+    </collation>
+    <collation id="25" parent="1" name="cp850_general_ci">
+      <Charset>cp850</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="26" parent="1" name="cp852_bin">
+      <Charset>cp852</Charset>
+    </collation>
+    <collation id="27" parent="1" name="cp852_general_ci">
+      <Charset>cp852</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="28" parent="1" name="cp866_bin">
+      <Charset>cp866</Charset>
+    </collation>
+    <collation id="29" parent="1" name="cp866_general_ci">
+      <Charset>cp866</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="30" parent="1" name="cp932_bin">
+      <Charset>cp932</Charset>
+    </collation>
+    <collation id="31" parent="1" name="cp932_japanese_ci">
+      <Charset>cp932</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="32" parent="1" name="dec8_bin">
+      <Charset>dec8</Charset>
+    </collation>
+    <collation id="33" parent="1" name="dec8_swedish_ci">
+      <Charset>dec8</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="34" parent="1" name="eucjpms_bin">
+      <Charset>eucjpms</Charset>
+    </collation>
+    <collation id="35" parent="1" name="eucjpms_japanese_ci">
+      <Charset>eucjpms</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="36" parent="1" name="euckr_bin">
+      <Charset>euckr</Charset>
+    </collation>
+    <collation id="37" parent="1" name="euckr_korean_ci">
+      <Charset>euckr</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="38" parent="1" name="gb18030_bin">
+      <Charset>gb18030</Charset>
+    </collation>
+    <collation id="39" parent="1" name="gb18030_chinese_ci">
+      <Charset>gb18030</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="40" parent="1" name="gb18030_unicode_520_ci">
+      <Charset>gb18030</Charset>
+    </collation>
+    <collation id="41" parent="1" name="gb2312_bin">
+      <Charset>gb2312</Charset>
+    </collation>
+    <collation id="42" parent="1" name="gb2312_chinese_ci">
+      <Charset>gb2312</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="43" parent="1" name="gbk_bin">
+      <Charset>gbk</Charset>
+    </collation>
+    <collation id="44" parent="1" name="gbk_chinese_ci">
+      <Charset>gbk</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="45" parent="1" name="geostd8_bin">
+      <Charset>geostd8</Charset>
+    </collation>
+    <collation id="46" parent="1" name="geostd8_general_ci">
+      <Charset>geostd8</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="47" parent="1" name="greek_bin">
+      <Charset>greek</Charset>
+    </collation>
+    <collation id="48" parent="1" name="greek_general_ci">
+      <Charset>greek</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="49" parent="1" name="hebrew_bin">
+      <Charset>hebrew</Charset>
+    </collation>
+    <collation id="50" parent="1" name="hebrew_general_ci">
+      <Charset>hebrew</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="51" parent="1" name="hp8_bin">
+      <Charset>hp8</Charset>
+    </collation>
+    <collation id="52" parent="1" name="hp8_english_ci">
+      <Charset>hp8</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="53" parent="1" name="keybcs2_bin">
+      <Charset>keybcs2</Charset>
+    </collation>
+    <collation id="54" parent="1" name="keybcs2_general_ci">
+      <Charset>keybcs2</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="55" parent="1" name="koi8r_bin">
+      <Charset>koi8r</Charset>
+    </collation>
+    <collation id="56" parent="1" name="koi8r_general_ci">
+      <Charset>koi8r</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="57" parent="1" name="koi8u_bin">
+      <Charset>koi8u</Charset>
+    </collation>
+    <collation id="58" parent="1" name="koi8u_general_ci">
+      <Charset>koi8u</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="59" parent="1" name="latin1_bin">
+      <Charset>latin1</Charset>
+    </collation>
+    <collation id="60" parent="1" name="latin1_danish_ci">
+      <Charset>latin1</Charset>
+    </collation>
+    <collation id="61" parent="1" name="latin1_general_ci">
+      <Charset>latin1</Charset>
+    </collation>
+    <collation id="62" parent="1" name="latin1_general_cs">
+      <Charset>latin1</Charset>
+    </collation>
+    <collation id="63" parent="1" name="latin1_german1_ci">
+      <Charset>latin1</Charset>
+    </collation>
+    <collation id="64" parent="1" name="latin1_german2_ci">
+      <Charset>latin1</Charset>
+    </collation>
+    <collation id="65" parent="1" name="latin1_spanish_ci">
+      <Charset>latin1</Charset>
+    </collation>
+    <collation id="66" parent="1" name="latin1_swedish_ci">
+      <Charset>latin1</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="67" parent="1" name="latin2_bin">
+      <Charset>latin2</Charset>
+    </collation>
+    <collation id="68" parent="1" name="latin2_croatian_ci">
+      <Charset>latin2</Charset>
+    </collation>
+    <collation id="69" parent="1" name="latin2_czech_cs">
+      <Charset>latin2</Charset>
+    </collation>
+    <collation id="70" parent="1" name="latin2_general_ci">
+      <Charset>latin2</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="71" parent="1" name="latin2_hungarian_ci">
+      <Charset>latin2</Charset>
+    </collation>
+    <collation id="72" parent="1" name="latin5_bin">
+      <Charset>latin5</Charset>
+    </collation>
+    <collation id="73" parent="1" name="latin5_turkish_ci">
+      <Charset>latin5</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="74" parent="1" name="latin7_bin">
+      <Charset>latin7</Charset>
+    </collation>
+    <collation id="75" parent="1" name="latin7_estonian_cs">
+      <Charset>latin7</Charset>
+    </collation>
+    <collation id="76" parent="1" name="latin7_general_ci">
+      <Charset>latin7</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="77" parent="1" name="latin7_general_cs">
+      <Charset>latin7</Charset>
+    </collation>
+    <collation id="78" parent="1" name="macce_bin">
+      <Charset>macce</Charset>
+    </collation>
+    <collation id="79" parent="1" name="macce_general_ci">
+      <Charset>macce</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="80" parent="1" name="macroman_bin">
+      <Charset>macroman</Charset>
+    </collation>
+    <collation id="81" parent="1" name="macroman_general_ci">
+      <Charset>macroman</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="82" parent="1" name="sjis_bin">
+      <Charset>sjis</Charset>
+    </collation>
+    <collation id="83" parent="1" name="sjis_japanese_ci">
+      <Charset>sjis</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="84" parent="1" name="swe7_bin">
+      <Charset>swe7</Charset>
+    </collation>
+    <collation id="85" parent="1" name="swe7_swedish_ci">
+      <Charset>swe7</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="86" parent="1" name="tis620_bin">
+      <Charset>tis620</Charset>
+    </collation>
+    <collation id="87" parent="1" name="tis620_thai_ci">
+      <Charset>tis620</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="88" parent="1" name="ucs2_bin">
+      <Charset>ucs2</Charset>
+    </collation>
+    <collation id="89" parent="1" name="ucs2_croatian_ci">
+      <Charset>ucs2</Charset>
+    </collation>
+    <collation id="90" parent="1" name="ucs2_czech_ci">
+      <Charset>ucs2</Charset>
+    </collation>
+    <collation id="91" parent="1" name="ucs2_danish_ci">
+      <Charset>ucs2</Charset>
+    </collation>
+    <collation id="92" parent="1" name="ucs2_esperanto_ci">
+      <Charset>ucs2</Charset>
+    </collation>
+    <collation id="93" parent="1" name="ucs2_estonian_ci">
+      <Charset>ucs2</Charset>
+    </collation>
+    <collation id="94" parent="1" name="ucs2_general_ci">
+      <Charset>ucs2</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="95" parent="1" name="ucs2_general_mysql500_ci">
+      <Charset>ucs2</Charset>
+    </collation>
+    <collation id="96" parent="1" name="ucs2_german2_ci">
+      <Charset>ucs2</Charset>
+    </collation>
+    <collation id="97" parent="1" name="ucs2_hungarian_ci">
+      <Charset>ucs2</Charset>
+    </collation>
+    <collation id="98" parent="1" name="ucs2_icelandic_ci">
+      <Charset>ucs2</Charset>
+    </collation>
+    <collation id="99" parent="1" name="ucs2_latvian_ci">
+      <Charset>ucs2</Charset>
+    </collation>
+    <collation id="100" parent="1" name="ucs2_lithuanian_ci">
+      <Charset>ucs2</Charset>
+    </collation>
+    <collation id="101" parent="1" name="ucs2_persian_ci">
+      <Charset>ucs2</Charset>
+    </collation>
+    <collation id="102" parent="1" name="ucs2_polish_ci">
+      <Charset>ucs2</Charset>
+    </collation>
+    <collation id="103" parent="1" name="ucs2_roman_ci">
+      <Charset>ucs2</Charset>
+    </collation>
+    <collation id="104" parent="1" name="ucs2_romanian_ci">
+      <Charset>ucs2</Charset>
+    </collation>
+    <collation id="105" parent="1" name="ucs2_sinhala_ci">
+      <Charset>ucs2</Charset>
+    </collation>
+    <collation id="106" parent="1" name="ucs2_slovak_ci">
+      <Charset>ucs2</Charset>
+    </collation>
+    <collation id="107" parent="1" name="ucs2_slovenian_ci">
+      <Charset>ucs2</Charset>
+    </collation>
+    <collation id="108" parent="1" name="ucs2_spanish2_ci">
+      <Charset>ucs2</Charset>
+    </collation>
+    <collation id="109" parent="1" name="ucs2_spanish_ci">
+      <Charset>ucs2</Charset>
+    </collation>
+    <collation id="110" parent="1" name="ucs2_swedish_ci">
+      <Charset>ucs2</Charset>
+    </collation>
+    <collation id="111" parent="1" name="ucs2_turkish_ci">
+      <Charset>ucs2</Charset>
+    </collation>
+    <collation id="112" parent="1" name="ucs2_unicode_520_ci">
+      <Charset>ucs2</Charset>
+    </collation>
+    <collation id="113" parent="1" name="ucs2_unicode_ci">
+      <Charset>ucs2</Charset>
+    </collation>
+    <collation id="114" parent="1" name="ucs2_vietnamese_ci">
+      <Charset>ucs2</Charset>
+    </collation>
+    <collation id="115" parent="1" name="ujis_bin">
+      <Charset>ujis</Charset>
+    </collation>
+    <collation id="116" parent="1" name="ujis_japanese_ci">
+      <Charset>ujis</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="117" parent="1" name="utf16_bin">
+      <Charset>utf16</Charset>
+    </collation>
+    <collation id="118" parent="1" name="utf16_croatian_ci">
+      <Charset>utf16</Charset>
+    </collation>
+    <collation id="119" parent="1" name="utf16_czech_ci">
+      <Charset>utf16</Charset>
+    </collation>
+    <collation id="120" parent="1" name="utf16_danish_ci">
+      <Charset>utf16</Charset>
+    </collation>
+    <collation id="121" parent="1" name="utf16_esperanto_ci">
+      <Charset>utf16</Charset>
+    </collation>
+    <collation id="122" parent="1" name="utf16_estonian_ci">
+      <Charset>utf16</Charset>
+    </collation>
+    <collation id="123" parent="1" name="utf16_general_ci">
+      <Charset>utf16</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="124" parent="1" name="utf16_german2_ci">
+      <Charset>utf16</Charset>
+    </collation>
+    <collation id="125" parent="1" name="utf16_hungarian_ci">
+      <Charset>utf16</Charset>
+    </collation>
+    <collation id="126" parent="1" name="utf16_icelandic_ci">
+      <Charset>utf16</Charset>
+    </collation>
+    <collation id="127" parent="1" name="utf16_latvian_ci">
+      <Charset>utf16</Charset>
+    </collation>
+    <collation id="128" parent="1" name="utf16_lithuanian_ci">
+      <Charset>utf16</Charset>
+    </collation>
+    <collation id="129" parent="1" name="utf16_persian_ci">
+      <Charset>utf16</Charset>
+    </collation>
+    <collation id="130" parent="1" name="utf16_polish_ci">
+      <Charset>utf16</Charset>
+    </collation>
+    <collation id="131" parent="1" name="utf16_roman_ci">
+      <Charset>utf16</Charset>
+    </collation>
+    <collation id="132" parent="1" name="utf16_romanian_ci">
+      <Charset>utf16</Charset>
+    </collation>
+    <collation id="133" parent="1" name="utf16_sinhala_ci">
+      <Charset>utf16</Charset>
+    </collation>
+    <collation id="134" parent="1" name="utf16_slovak_ci">
+      <Charset>utf16</Charset>
+    </collation>
+    <collation id="135" parent="1" name="utf16_slovenian_ci">
+      <Charset>utf16</Charset>
+    </collation>
+    <collation id="136" parent="1" name="utf16_spanish2_ci">
+      <Charset>utf16</Charset>
+    </collation>
+    <collation id="137" parent="1" name="utf16_spanish_ci">
+      <Charset>utf16</Charset>
+    </collation>
+    <collation id="138" parent="1" name="utf16_swedish_ci">
+      <Charset>utf16</Charset>
+    </collation>
+    <collation id="139" parent="1" name="utf16_turkish_ci">
+      <Charset>utf16</Charset>
+    </collation>
+    <collation id="140" parent="1" name="utf16_unicode_520_ci">
+      <Charset>utf16</Charset>
+    </collation>
+    <collation id="141" parent="1" name="utf16_unicode_ci">
+      <Charset>utf16</Charset>
+    </collation>
+    <collation id="142" parent="1" name="utf16_vietnamese_ci">
+      <Charset>utf16</Charset>
+    </collation>
+    <collation id="143" parent="1" name="utf16le_bin">
+      <Charset>utf16le</Charset>
+    </collation>
+    <collation id="144" parent="1" name="utf16le_general_ci">
+      <Charset>utf16le</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="145" parent="1" name="utf32_bin">
+      <Charset>utf32</Charset>
+    </collation>
+    <collation id="146" parent="1" name="utf32_croatian_ci">
+      <Charset>utf32</Charset>
+    </collation>
+    <collation id="147" parent="1" name="utf32_czech_ci">
+      <Charset>utf32</Charset>
+    </collation>
+    <collation id="148" parent="1" name="utf32_danish_ci">
+      <Charset>utf32</Charset>
+    </collation>
+    <collation id="149" parent="1" name="utf32_esperanto_ci">
+      <Charset>utf32</Charset>
+    </collation>
+    <collation id="150" parent="1" name="utf32_estonian_ci">
+      <Charset>utf32</Charset>
+    </collation>
+    <collation id="151" parent="1" name="utf32_general_ci">
+      <Charset>utf32</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="152" parent="1" name="utf32_german2_ci">
+      <Charset>utf32</Charset>
+    </collation>
+    <collation id="153" parent="1" name="utf32_hungarian_ci">
+      <Charset>utf32</Charset>
+    </collation>
+    <collation id="154" parent="1" name="utf32_icelandic_ci">
+      <Charset>utf32</Charset>
+    </collation>
+    <collation id="155" parent="1" name="utf32_latvian_ci">
+      <Charset>utf32</Charset>
+    </collation>
+    <collation id="156" parent="1" name="utf32_lithuanian_ci">
+      <Charset>utf32</Charset>
+    </collation>
+    <collation id="157" parent="1" name="utf32_persian_ci">
+      <Charset>utf32</Charset>
+    </collation>
+    <collation id="158" parent="1" name="utf32_polish_ci">
+      <Charset>utf32</Charset>
+    </collation>
+    <collation id="159" parent="1" name="utf32_roman_ci">
+      <Charset>utf32</Charset>
+    </collation>
+    <collation id="160" parent="1" name="utf32_romanian_ci">
+      <Charset>utf32</Charset>
+    </collation>
+    <collation id="161" parent="1" name="utf32_sinhala_ci">
+      <Charset>utf32</Charset>
+    </collation>
+    <collation id="162" parent="1" name="utf32_slovak_ci">
+      <Charset>utf32</Charset>
+    </collation>
+    <collation id="163" parent="1" name="utf32_slovenian_ci">
+      <Charset>utf32</Charset>
+    </collation>
+    <collation id="164" parent="1" name="utf32_spanish2_ci">
+      <Charset>utf32</Charset>
+    </collation>
+    <collation id="165" parent="1" name="utf32_spanish_ci">
+      <Charset>utf32</Charset>
+    </collation>
+    <collation id="166" parent="1" name="utf32_swedish_ci">
+      <Charset>utf32</Charset>
+    </collation>
+    <collation id="167" parent="1" name="utf32_turkish_ci">
+      <Charset>utf32</Charset>
+    </collation>
+    <collation id="168" parent="1" name="utf32_unicode_520_ci">
+      <Charset>utf32</Charset>
+    </collation>
+    <collation id="169" parent="1" name="utf32_unicode_ci">
+      <Charset>utf32</Charset>
+    </collation>
+    <collation id="170" parent="1" name="utf32_vietnamese_ci">
+      <Charset>utf32</Charset>
+    </collation>
+    <collation id="171" parent="1" name="utf8_bin">
+      <Charset>utf8</Charset>
+    </collation>
+    <collation id="172" parent="1" name="utf8_croatian_ci">
+      <Charset>utf8</Charset>
+    </collation>
+    <collation id="173" parent="1" name="utf8_czech_ci">
+      <Charset>utf8</Charset>
+    </collation>
+    <collation id="174" parent="1" name="utf8_danish_ci">
+      <Charset>utf8</Charset>
+    </collation>
+    <collation id="175" parent="1" name="utf8_esperanto_ci">
+      <Charset>utf8</Charset>
+    </collation>
+    <collation id="176" parent="1" name="utf8_estonian_ci">
+      <Charset>utf8</Charset>
+    </collation>
+    <collation id="177" parent="1" name="utf8_general_ci">
+      <Charset>utf8</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="178" parent="1" name="utf8_general_mysql500_ci">
+      <Charset>utf8</Charset>
+    </collation>
+    <collation id="179" parent="1" name="utf8_german2_ci">
+      <Charset>utf8</Charset>
+    </collation>
+    <collation id="180" parent="1" name="utf8_hungarian_ci">
+      <Charset>utf8</Charset>
+    </collation>
+    <collation id="181" parent="1" name="utf8_icelandic_ci">
+      <Charset>utf8</Charset>
+    </collation>
+    <collation id="182" parent="1" name="utf8_latvian_ci">
+      <Charset>utf8</Charset>
+    </collation>
+    <collation id="183" parent="1" name="utf8_lithuanian_ci">
+      <Charset>utf8</Charset>
+    </collation>
+    <collation id="184" parent="1" name="utf8_persian_ci">
+      <Charset>utf8</Charset>
+    </collation>
+    <collation id="185" parent="1" name="utf8_polish_ci">
+      <Charset>utf8</Charset>
+    </collation>
+    <collation id="186" parent="1" name="utf8_roman_ci">
+      <Charset>utf8</Charset>
+    </collation>
+    <collation id="187" parent="1" name="utf8_romanian_ci">
+      <Charset>utf8</Charset>
+    </collation>
+    <collation id="188" parent="1" name="utf8_sinhala_ci">
+      <Charset>utf8</Charset>
+    </collation>
+    <collation id="189" parent="1" name="utf8_slovak_ci">
+      <Charset>utf8</Charset>
+    </collation>
+    <collation id="190" parent="1" name="utf8_slovenian_ci">
+      <Charset>utf8</Charset>
+    </collation>
+    <collation id="191" parent="1" name="utf8_spanish2_ci">
+      <Charset>utf8</Charset>
+    </collation>
+    <collation id="192" parent="1" name="utf8_spanish_ci">
+      <Charset>utf8</Charset>
+    </collation>
+    <collation id="193" parent="1" name="utf8_swedish_ci">
+      <Charset>utf8</Charset>
+    </collation>
+    <collation id="194" parent="1" name="utf8_tolower_ci">
+      <Charset>utf8</Charset>
+    </collation>
+    <collation id="195" parent="1" name="utf8_turkish_ci">
+      <Charset>utf8</Charset>
+    </collation>
+    <collation id="196" parent="1" name="utf8_unicode_520_ci">
+      <Charset>utf8</Charset>
+    </collation>
+    <collation id="197" parent="1" name="utf8_unicode_ci">
+      <Charset>utf8</Charset>
+    </collation>
+    <collation id="198" parent="1" name="utf8_vietnamese_ci">
+      <Charset>utf8</Charset>
+    </collation>
+    <collation id="199" parent="1" name="utf8mb4_0900_ai_ci">
+      <Charset>utf8mb4</Charset>
+      <DefaultForCharset>1</DefaultForCharset>
+    </collation>
+    <collation id="200" parent="1" name="utf8mb4_0900_as_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="201" parent="1" name="utf8mb4_0900_as_cs">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="202" parent="1" name="utf8mb4_0900_bin">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="203" parent="1" name="utf8mb4_bin">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="204" parent="1" name="utf8mb4_croatian_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="205" parent="1" name="utf8mb4_cs_0900_ai_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="206" parent="1" name="utf8mb4_cs_0900_as_cs">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="207" parent="1" name="utf8mb4_czech_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="208" parent="1" name="utf8mb4_da_0900_ai_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="209" parent="1" name="utf8mb4_da_0900_as_cs">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="210" parent="1" name="utf8mb4_danish_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="211" parent="1" name="utf8mb4_de_pb_0900_ai_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="212" parent="1" name="utf8mb4_de_pb_0900_as_cs">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="213" parent="1" name="utf8mb4_eo_0900_ai_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="214" parent="1" name="utf8mb4_eo_0900_as_cs">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="215" parent="1" name="utf8mb4_es_0900_ai_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="216" parent="1" name="utf8mb4_es_0900_as_cs">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="217" parent="1" name="utf8mb4_es_trad_0900_ai_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="218" parent="1" name="utf8mb4_es_trad_0900_as_cs">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="219" parent="1" name="utf8mb4_esperanto_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="220" parent="1" name="utf8mb4_estonian_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="221" parent="1" name="utf8mb4_et_0900_ai_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="222" parent="1" name="utf8mb4_et_0900_as_cs">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="223" parent="1" name="utf8mb4_general_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="224" parent="1" name="utf8mb4_german2_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="225" parent="1" name="utf8mb4_hr_0900_ai_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="226" parent="1" name="utf8mb4_hr_0900_as_cs">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="227" parent="1" name="utf8mb4_hu_0900_ai_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="228" parent="1" name="utf8mb4_hu_0900_as_cs">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="229" parent="1" name="utf8mb4_hungarian_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="230" parent="1" name="utf8mb4_icelandic_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="231" parent="1" name="utf8mb4_is_0900_ai_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="232" parent="1" name="utf8mb4_is_0900_as_cs">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="233" parent="1" name="utf8mb4_ja_0900_as_cs">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="234" parent="1" name="utf8mb4_ja_0900_as_cs_ks">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="235" parent="1" name="utf8mb4_la_0900_ai_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="236" parent="1" name="utf8mb4_la_0900_as_cs">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="237" parent="1" name="utf8mb4_latvian_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="238" parent="1" name="utf8mb4_lithuanian_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="239" parent="1" name="utf8mb4_lt_0900_ai_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="240" parent="1" name="utf8mb4_lt_0900_as_cs">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="241" parent="1" name="utf8mb4_lv_0900_ai_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="242" parent="1" name="utf8mb4_lv_0900_as_cs">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="243" parent="1" name="utf8mb4_persian_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="244" parent="1" name="utf8mb4_pl_0900_ai_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="245" parent="1" name="utf8mb4_pl_0900_as_cs">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="246" parent="1" name="utf8mb4_polish_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="247" parent="1" name="utf8mb4_ro_0900_ai_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="248" parent="1" name="utf8mb4_ro_0900_as_cs">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="249" parent="1" name="utf8mb4_roman_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="250" parent="1" name="utf8mb4_romanian_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="251" parent="1" name="utf8mb4_ru_0900_ai_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="252" parent="1" name="utf8mb4_ru_0900_as_cs">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="253" parent="1" name="utf8mb4_sinhala_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="254" parent="1" name="utf8mb4_sk_0900_ai_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="255" parent="1" name="utf8mb4_sk_0900_as_cs">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="256" parent="1" name="utf8mb4_sl_0900_ai_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="257" parent="1" name="utf8mb4_sl_0900_as_cs">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="258" parent="1" name="utf8mb4_slovak_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="259" parent="1" name="utf8mb4_slovenian_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="260" parent="1" name="utf8mb4_spanish2_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="261" parent="1" name="utf8mb4_spanish_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="262" parent="1" name="utf8mb4_sv_0900_ai_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="263" parent="1" name="utf8mb4_sv_0900_as_cs">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="264" parent="1" name="utf8mb4_swedish_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="265" parent="1" name="utf8mb4_tr_0900_ai_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="266" parent="1" name="utf8mb4_tr_0900_as_cs">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="267" parent="1" name="utf8mb4_turkish_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="268" parent="1" name="utf8mb4_unicode_520_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="269" parent="1" name="utf8mb4_unicode_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="270" parent="1" name="utf8mb4_vi_0900_ai_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="271" parent="1" name="utf8mb4_vi_0900_as_cs">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="272" parent="1" name="utf8mb4_vietnamese_ci">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <collation id="273" parent="1" name="utf8mb4_zh_0900_as_cs">
+      <Charset>utf8mb4</Charset>
+    </collation>
+    <schema id="274" parent="1" name="information_schema">
+      <CollationName>utf8_general_ci</CollationName>
+    </schema>
+    <schema id="275" parent="1" name="jzo2o-customer">
+      <AutoIntrospectionLevel>3</AutoIntrospectionLevel>
+      <LastIntrospectionLevel>3</LastIntrospectionLevel>
+      <LastIntrospectionLocalTimestamp>2026-12-10.01:12:00</LastIntrospectionLocalTimestamp>
+      <CollationName>utf8mb4_general_ci</CollationName>
+    </schema>
+    <schema id="276" parent="1" name="jzo2o-foundations">
+      <AutoIntrospectionLevel>3</AutoIntrospectionLevel>
+      <LastIntrospectionLevel>3</LastIntrospectionLevel>
+      <LastIntrospectionLocalTimestamp>2026-12-10.01:12:00</LastIntrospectionLocalTimestamp>
+      <CollationName>utf8mb4_general_ci</CollationName>
+    </schema>
+    <schema id="277" parent="1" name="jzo2o-market">
+      <AutoIntrospectionLevel>3</AutoIntrospectionLevel>
+      <LastIntrospectionLevel>3</LastIntrospectionLevel>
+      <LastIntrospectionLocalTimestamp>2026-12-10.01:12:00</LastIntrospectionLocalTimestamp>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </schema>
+    <schema id="278" parent="1" name="jzo2o-orders">
+      <AutoIntrospectionLevel>3</AutoIntrospectionLevel>
+      <LastIntrospectionLevel>3</LastIntrospectionLevel>
+      <LastIntrospectionLocalTimestamp>2026-12-10.01:12:00</LastIntrospectionLocalTimestamp>
+      <CollationName>utf8mb4_general_ci</CollationName>
+    </schema>
+    <schema id="279" parent="1" name="jzo2o-trade">
+      <AutoIntrospectionLevel>3</AutoIntrospectionLevel>
+      <LastIntrospectionLevel>3</LastIntrospectionLevel>
+      <LastIntrospectionLocalTimestamp>2026-12-10.01:12:00</LastIntrospectionLocalTimestamp>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </schema>
+    <schema id="280" parent="1" name="mysql">
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </schema>
+    <schema id="281" parent="1" name="performance_schema">
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </schema>
+    <schema id="282" parent="1" name="sys">
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </schema>
+    <schema id="283" parent="1" name="xxl_job">
+      <CollationName>utf8mb4_unicode_ci</CollationName>
+    </schema>
+    <user id="284" parent="1" name="mysql.infoschema">
+      <CanLogin>0</CanLogin>
+      <Host>localhost</Host>
+    </user>
+    <user id="285" parent="1" name="mysql.session">
+      <CanLogin>0</CanLogin>
+      <Host>localhost</Host>
+    </user>
+    <user id="286" parent="1" name="mysql.sys">
+      <CanLogin>0</CanLogin>
+      <Host>localhost</Host>
+    </user>
+    <user id="287" parent="1" name="root"/>
+    <user id="288" parent="1" name="root">
+      <Host>localhost</Host>
+    </user>
+    <table id="289" parent="275" name="address_book">
+      <Comment>地址薄</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <Options>row_format
+DYNAMIC</Options>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="290" parent="275" name="agency_certification">
+      <Comment>机构认证信息表</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="291" parent="275" name="agency_certification_audit">
+      <Comment>机构认证审核表</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="292" parent="275" name="bank_account">
+      <Comment>银行账户</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="293" parent="275" name="common_user">
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <Options>row_format
+DYNAMIC</Options>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="294" parent="275" name="fail_msg">
+      <Comment>rabbitm发送失败消息</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <Options>row_format
+DYNAMIC</Options>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="295" parent="275" name="institution_staff">
+      <Comment>机构下属服务人员</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <Options>row_format
+DYNAMIC</Options>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="296" parent="275" name="orders">
+      <Comment>订单表</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <Options>row_format
+DYNAMIC</Options>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="297" parent="275" name="serve_provider">
+      <Comment>服务人员/机构表</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <Options>row_format
+DYNAMIC</Options>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="298" parent="275" name="serve_provider_settings">
+      <Comment>服务人员/机构附属信息</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <Options>row_format
+DYNAMIC</Options>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="299" parent="275" name="serve_provider_sync">
+      <Comment>评分同步列表</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <Options>row_format
+DYNAMIC</Options>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="300" parent="275" name="serve_skill">
+      <Comment>服务技能表</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <Options>row_format
+DYNAMIC</Options>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="301" parent="275" name="worker_certification">
+      <Comment>服务人员认证信息表</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="302" parent="275" name="worker_certification_audit">
+      <Comment>服务人员认证审核表</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="303" parent="276" name="city_directory">
+      <Comment>城市编码表</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <Options>row_format
+DYNAMIC</Options>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="304" parent="276" name="config_region">
+      <Comment>区域业务配置</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <Options>row_format
+DYNAMIC</Options>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="305" parent="276" name="operator">
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <CollationName>utf8mb4_general_ci</CollationName>
+    </table>
+    <table id="306" parent="276" name="region">
+      <Comment>区域表</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <Options>row_format
+DYNAMIC</Options>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="307" parent="276" name="serve">
+      <Comment>服务表</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <Options>row_format
+DYNAMIC</Options>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="308" parent="276" name="serve_item">
+      <Comment>服务项表</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <Options>row_format
+DYNAMIC</Options>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="309" parent="276" name="serve_sync">
+      <Comment>服务同步表</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <Options>row_format
+DYNAMIC</Options>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="310" parent="276" name="serve_type">
+      <Comment>服务类型表</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <Options>row_format
+DYNAMIC</Options>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="311" parent="277" name="activity">
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <Options>row_format
+DYNAMIC</Options>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="312" parent="277" name="coupon">
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <Options>row_format
+DYNAMIC</Options>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="313" parent="277" name="coupon_use_back">
+      <Comment>优惠券使用回退记录</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <Options>row_format
+DYNAMIC</Options>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="314" parent="277" name="coupon_write_off">
+      <Comment>优惠券核销表</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <Options>row_format
+DYNAMIC</Options>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="315" parent="278" name="history_orders_serve_sync">
+      <Comment>服务单</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="316" parent="278" name="history_orders_sync">
+      <Comment>历史订单完成15天后同步到历史订单同步表中，通过canal同步到历史订单库中；1天后删除（删除条件当天数据和历史订单库中的订单数据数量一致）</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="317" parent="278" name="orders">
+      <Comment>订单表</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <Options>row_format
+DYNAMIC</Options>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="318" parent="278" name="orders_dispatch">
+      <Comment>派单池</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <Options>row_format
+DYNAMIC</Options>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="319" parent="278" name="orders_refund">
+      <Comment>订单退款表</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="320" parent="278" name="orders_seize">
+      <Comment>抢单池</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <Options>row_format
+DYNAMIC</Options>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="321" parent="278" name="orders_serve">
+      <Comment>服务单表</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <Options>row_format
+DYNAMIC</Options>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="322" parent="278" name="serve_provider_sync">
+      <Comment>服务状态表</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <Options>row_format
+DYNAMIC</Options>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </table>
+    <table id="323" parent="279" name="refund_record">
+      <Comment>退款记录表</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <Options>row_format
+DYNAMIC</Options>
+      <CollationName>utf8mb4_unicode_ci</CollationName>
+    </table>
+    <table id="324" parent="279" name="trading">
+      <Comment>交易订单表</Comment>
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <Options>row_format
+DYNAMIC</Options>
+      <CollationName>utf8_general_ci</CollationName>
+    </table>
+    <column id="325" parent="289" name="id">
+      <Comment>主键</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="326" parent="289" name="user_id">
+      <Comment>用户id</Comment>
+      <NotNull>1</NotNull>
+      <Position>2</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="327" parent="289" name="name">
+      <Comment>名称</Comment>
+      <NotNull>1</NotNull>
+      <Position>3</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="328" parent="289" name="phone">
+      <Comment>电话</Comment>
+      <NotNull>1</NotNull>
+      <Position>4</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="329" parent="289" name="province">
+      <Comment>省份</Comment>
+      <NotNull>1</NotNull>
+      <Position>5</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="330" parent="289" name="city">
+      <Comment>市级</Comment>
+      <NotNull>1</NotNull>
+      <Position>6</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="331" parent="289" name="county">
+      <Comment>区/县</Comment>
+      <NotNull>1</NotNull>
+      <Position>7</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="332" parent="289" name="address">
+      <Comment>详细地址</Comment>
+      <NotNull>1</NotNull>
+      <Position>8</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="333" parent="289" name="lon">
+      <Comment>经度</Comment>
+      <Position>9</Position>
+      <StoredType>double(10,5 digit)|0s</StoredType>
+    </column>
+    <column id="334" parent="289" name="lat">
+      <Comment>纬度</Comment>
+      <Position>10</Position>
+      <StoredType>double(10,5 digit)|0s</StoredType>
+    </column>
+    <column id="335" parent="289" name="is_default">
+      <Comment>是否为默认地址，0：否，1：是</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>11</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="336" parent="289" name="is_deleted">
+      <Comment>是否已删除，0：未删除，1：已删除</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>12</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="337" parent="289" name="create_time">
+      <Comment>创建时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>13</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="338" parent="289" name="create_by">
+      <Comment>创建者</Comment>
+      <Position>14</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="339" parent="289" name="update_time">
+      <Comment>更新时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <OnUpdate>CURRENT_TIMESTAMP</OnUpdate>
+      <Position>15</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="340" parent="289" name="update_by">
+      <Comment>更新者</Comment>
+      <Position>16</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <index id="341" parent="289" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="342" parent="289" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="343" parent="290" name="id">
+      <AutoIncrement>1700056806312669187</AutoIncrement>
+      <Comment>机构id</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="344" parent="290" name="name">
+      <Comment>企业名称</Comment>
+      <Position>2</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="345" parent="290" name="id_number">
+      <Comment>统一社会信用代码</Comment>
+      <Position>3</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="346" parent="290" name="legal_person_name">
+      <Comment>法人姓名</Comment>
+      <Position>4</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="347" parent="290" name="legal_person_id_card_no">
+      <Comment>法人身份证号</Comment>
+      <Position>5</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="348" parent="290" name="business_license">
+      <Comment>营业执照</Comment>
+      <Position>6</Position>
+      <StoredType>varchar(100)|0s</StoredType>
+    </column>
+    <column id="349" parent="290" name="certification_status">
+      <Comment>认证状态，0：初始态，1：认证中，2：认证成功，3认证失败</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>7</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="350" parent="290" name="certification_time">
+      <Comment>认证时间</Comment>
+      <Position>8</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="351" parent="290" name="create_time">
+      <Comment>创建时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>9</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="352" parent="290" name="update_time">
+      <Comment>更新时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <OnUpdate>CURRENT_TIMESTAMP</OnUpdate>
+      <Position>10</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <index id="353" parent="290" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="354" parent="290" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="355" parent="291" name="id">
+      <Comment>主键</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="356" parent="291" name="serve_provider_id">
+      <Comment>机构id</Comment>
+      <Position>2</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="357" parent="291" name="name">
+      <Comment>企业名称</Comment>
+      <Position>3</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="358" parent="291" name="id_number">
+      <Comment>统一社会信用代码</Comment>
+      <Position>4</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="359" parent="291" name="legal_person_name">
+      <Comment>法人姓名</Comment>
+      <Position>5</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="360" parent="291" name="legal_person_id_card_no">
+      <Comment>法人身份证号</Comment>
+      <Position>6</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="361" parent="291" name="business_license">
+      <Comment>营业执照</Comment>
+      <Position>7</Position>
+      <StoredType>varchar(100)|0s</StoredType>
+    </column>
+    <column id="362" parent="291" name="audit_status">
+      <Comment>审核状态，0：未审核，1：已审核</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>8</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="363" parent="291" name="auditor_id">
+      <Comment>审核人id</Comment>
+      <Position>9</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="364" parent="291" name="auditor_name">
+      <Comment>审核人姓名</Comment>
+      <Position>10</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="365" parent="291" name="audit_time">
+      <Comment>审核时间</Comment>
+      <Position>11</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="366" parent="291" name="certification_status">
+      <Comment>认证状态，1：认证中，2：认证成功，3：认证失败</Comment>
+      <DefaultExpression>1</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>12</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="367" parent="291" name="reject_reason">
+      <Comment>驳回原因</Comment>
+      <Position>13</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="368" parent="291" name="create_time">
+      <Comment>创建时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>14</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="369" parent="291" name="update_time">
+      <Comment>更新时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <OnUpdate>CURRENT_TIMESTAMP</OnUpdate>
+      <Position>15</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <index id="370" parent="291" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="371" parent="291" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="372" parent="292" name="id">
+      <Comment>服务人员/机构id</Comment>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="373" parent="292" name="type">
+      <Comment>类型，2：服务人员，3：服务机构</Comment>
+      <Position>2</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="374" parent="292" name="name">
+      <Comment>户名</Comment>
+      <Position>3</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="375" parent="292" name="bank_name">
+      <Comment>银行名称</Comment>
+      <Position>4</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="376" parent="292" name="province">
+      <Comment>省</Comment>
+      <Position>5</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="377" parent="292" name="city">
+      <Comment>市</Comment>
+      <Position>6</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="378" parent="292" name="district">
+      <Comment>区</Comment>
+      <Position>7</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="379" parent="292" name="branch">
+      <Comment>网点</Comment>
+      <Position>8</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="380" parent="292" name="account">
+      <Comment>银行账号</Comment>
+      <Position>9</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="381" parent="292" name="account_certification">
+      <Comment>开户证明</Comment>
+      <Position>10</Position>
+      <StoredType>varchar(100)|0s</StoredType>
+    </column>
+    <column id="382" parent="292" name="create_time">
+      <Comment>创建时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>11</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="383" parent="292" name="update_time">
+      <Comment>更新时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <OnUpdate>CURRENT_TIMESTAMP</OnUpdate>
+      <Position>12</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="384" parent="293" name="id">
+      <Comment>用户id</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="385" parent="293" name="status">
+      <Comment>状态，0：正常，1：冻结</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>2</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="386" parent="293" name="nickname">
+      <Comment>昵称</Comment>
+      <Position>3</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="387" parent="293" name="phone">
+      <Comment>电话</Comment>
+      <Position>4</Position>
+      <StoredType>varchar(25)|0s</StoredType>
+    </column>
+    <column id="388" parent="293" name="avatar">
+      <Comment>头像</Comment>
+      <Position>5</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="389" parent="293" name="open_id">
+      <Position>6</Position>
+      <StoredType>varchar(100)|0s</StoredType>
+    </column>
+    <column id="390" parent="293" name="account_lock_reason">
+      <Comment>账号冻结原因</Comment>
+      <Position>7</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="391" parent="293" name="create_time">
+      <Comment>创建时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>8</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="392" parent="293" name="update_time">
+      <Comment>更新时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <OnUpdate>CURRENT_TIMESTAMP</OnUpdate>
+      <Position>9</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="393" parent="293" name="is_deleted">
+      <DefaultExpression>0</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>10</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <index id="394" parent="293" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="395" parent="293" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="396" parent="294" name="id">
+      <Comment>消息id</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="397" parent="294" name="exchange">
+      <Comment>交换机</Comment>
+      <NotNull>1</NotNull>
+      <Position>2</Position>
+      <StoredType>varchar(100)|0s</StoredType>
+    </column>
+    <column id="398" parent="294" name="routing_key">
+      <Comment>路由key</Comment>
+      <Position>3</Position>
+      <StoredType>varchar(100)|0s</StoredType>
+    </column>
+    <column id="399" parent="294" name="msg">
+      <Comment>消息</Comment>
+      <Position>4</Position>
+      <StoredType>text|0s</StoredType>
+    </column>
+    <column id="400" parent="294" name="reason">
+      <Comment>原因</Comment>
+      <Position>5</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="401" parent="294" name="delay_msg_execute_time">
+      <Comment>延迟消息执行时间</Comment>
+      <NotNull>1</NotNull>
+      <Position>6</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="402" parent="294" name="next_fetch_time">
+      <Comment>下次拉取时间</Comment>
+      <Position>7</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="403" parent="294" name="create_time">
+      <Position>8</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="404" parent="294" name="update_time">
+      <Position>9</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <index id="405" parent="294" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="406" parent="294" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="407" parent="295" name="id">
+      <Comment>主键</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="408" parent="295" name="institution_id">
+      <Comment>服务机构id</Comment>
+      <Position>2</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="409" parent="295" name="code">
+      <Comment>编号</Comment>
+      <Position>3</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="410" parent="295" name="name">
+      <Comment>名称</Comment>
+      <Position>4</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="411" parent="295" name="phone">
+      <Comment>电话</Comment>
+      <Position>5</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="412" parent="295" name="id_card_no">
+      <Comment>身份证号</Comment>
+      <NotNull>1</NotNull>
+      <Position>6</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="413" parent="295" name="certification_imgs">
+      <Comment>证明资料列表</Comment>
+      <Position>7</Position>
+      <StoredType>json|0s</StoredType>
+    </column>
+    <column id="414" parent="295" name="create_time">
+      <Comment>创建时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>8</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="415" parent="295" name="update_time">
+      <Comment>更新时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <OnUpdate>CURRENT_TIMESTAMP</OnUpdate>
+      <Position>9</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="416" parent="295" name="is_deleted">
+      <Comment>是否已删除，0：未删除，1：已删除</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>10</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <index id="417" parent="295" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="418" parent="295" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="419" parent="296" name="id">
+      <Comment>订单id</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="420" parent="296" name="user_id">
+      <Comment>订单所属人</Comment>
+      <NotNull>1</NotNull>
+      <Position>2</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="421" parent="296" name="serve_type_id">
+      <Comment>服务类型id</Comment>
+      <Position>3</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="422" parent="296" name="serve_type_name">
+      <Comment>服务类型名称</Comment>
+      <Position>4</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="423" parent="296" name="serve_item_id">
+      <Comment>服务项id</Comment>
+      <NotNull>1</NotNull>
+      <Position>5</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="424" parent="296" name="serve_item_name">
+      <Comment>服务项名称</Comment>
+      <Position>6</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="425" parent="296" name="serve_item_img">
+      <Comment>服务项图片</Comment>
+      <Position>7</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="426" parent="296" name="unit">
+      <Comment>服务单位</Comment>
+      <Position>8</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="427" parent="296" name="serve_id">
+      <Comment>服务id</Comment>
+      <NotNull>1</NotNull>
+      <Position>9</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="428" parent="296" name="orders_status">
+      <Comment>订单状态，0：待支付，100：派单中，200：待服务，300：服务中，500：订单完成，600：已取消，700：已关闭</Comment>
+      <NotNull>1</NotNull>
+      <Position>10</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="429" parent="296" name="pay_status">
+      <Comment>支付状态，2：待支付，4：支付成功</Comment>
+      <Position>11</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="430" parent="296" name="refund_status">
+      <Comment>退款状态 1退款中 2退款成功 3退款失败</Comment>
+      <Position>12</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="431" parent="296" name="price">
+      <Comment>单价</Comment>
+      <NotNull>1</NotNull>
+      <Position>13</Position>
+      <StoredType>decimal(10,2 digit)|0s</StoredType>
+    </column>
+    <column id="432" parent="296" name="pur_num">
+      <Comment>购买数量</Comment>
+      <DefaultExpression>1</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>14</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="433" parent="296" name="total_amount">
+      <Comment>订单总金额</Comment>
+      <NotNull>1</NotNull>
+      <Position>15</Position>
+      <StoredType>decimal(10,2 digit)|0s</StoredType>
+    </column>
+    <column id="434" parent="296" name="real_pay_amount">
+      <Comment>实际支付金额</Comment>
+      <NotNull>1</NotNull>
+      <Position>16</Position>
+      <StoredType>decimal(10,2 digit)|0s</StoredType>
+    </column>
+    <column id="435" parent="296" name="discount_amount">
+      <Comment>优惠金额</Comment>
+      <NotNull>1</NotNull>
+      <Position>17</Position>
+      <StoredType>decimal(10,2 digit)|0s</StoredType>
+    </column>
+    <column id="436" parent="296" name="city_code">
+      <Comment>城市编码</Comment>
+      <NotNull>1</NotNull>
+      <Position>18</Position>
+      <StoredType>varchar(20)|0s</StoredType>
+    </column>
+    <column id="437" parent="296" name="serve_address">
+      <Comment>服务详细地址</Comment>
+      <NotNull>1</NotNull>
+      <Position>19</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="438" parent="296" name="contacts_phone">
+      <Comment>联系人手机号</Comment>
+      <NotNull>1</NotNull>
+      <Position>20</Position>
+      <StoredType>varchar(20)|0s</StoredType>
+    </column>
+    <column id="439" parent="296" name="contacts_name">
+      <Comment>联系人姓名</Comment>
+      <NotNull>1</NotNull>
+      <Position>21</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="440" parent="296" name="serve_start_time">
+      <Comment>服务开始时间</Comment>
+      <NotNull>1</NotNull>
+      <Position>22</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="441" parent="296" name="pay_time">
+      <Comment>支付时间</Comment>
+      <Position>23</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="442" parent="296" name="evaluation_time">
+      <Comment>评价时间</Comment>
+      <Position>24</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="443" parent="296" name="evaluation_status">
+      <Comment>评价状态 0:未评价  1:已评价</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>25</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="444" parent="296" name="trading_order_no">
+      <Comment>支付服务交易单号</Comment>
+      <Position>26</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="445" parent="296" name="refund_no">
+      <Comment>支付服务退款单号</Comment>
+      <Position>27</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="446" parent="296" name="refund_id">
+      <Comment>第三方支付的退款单号</Comment>
+      <Position>28</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="447" parent="296" name="trading_channel">
+      <Comment>支付渠道</Comment>
+      <Position>29</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="448" parent="296" name="real_serve_end_time">
+      <Comment>实际服务完成时间</Comment>
+      <Position>30</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="449" parent="296" name="create_time">
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>31</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="450" parent="296" name="update_time">
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <OnUpdate>CURRENT_TIMESTAMP</OnUpdate>
+      <Position>32</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="451" parent="296" name="cancel_reason">
+      <Position>33</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="452" parent="296" name="location">
+      <Comment>经纬度</Comment>
+      <Position>34</Position>
+      <StoredType>varchar(100)|0s</StoredType>
+    </column>
+    <index id="453" parent="296" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="454" parent="296" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="455" parent="297" name="id">
+      <Comment>主键</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="456" parent="297" name="code">
+      <Comment>编号</Comment>
+      <Position>2</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="457" parent="297" name="type">
+      <Comment>类型，2：服务人员，3：服务机构</Comment>
+      <NotNull>1</NotNull>
+      <Position>3</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="458" parent="297" name="name">
+      <Comment>姓名</Comment>
+      <Position>4</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="459" parent="297" name="phone">
+      <Comment>电话</Comment>
+      <NotNull>1</NotNull>
+      <Position>5</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="460" parent="297" name="avatar">
+      <Comment>头像</Comment>
+      <Position>6</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="461" parent="297" name="status">
+      <Comment>状态，0：正常，1：冻结</Comment>
+      <NotNull>1</NotNull>
+      <Position>7</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="462" parent="297" name="settings_status">
+      <Comment>首次设置状态，0：未完成设置，1：已完成设置</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <Position>8</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="463" parent="297" name="password">
+      <Comment>机构登录密码</Comment>
+      <Position>9</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="464" parent="297" name="account_lock_reason">
+      <Comment>账号冻结原因</Comment>
+      <Position>10</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="465" parent="297" name="score">
+      <Comment>综合评分</Comment>
+      <Position>11</Position>
+      <StoredType>double|0s</StoredType>
+    </column>
+    <column id="466" parent="297" name="good_level_rate">
+      <Comment>好评率</Comment>
+      <Position>12</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="467" parent="297" name="create_time">
+      <Comment>创建时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>13</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="468" parent="297" name="update_time">
+      <Comment>更新时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <OnUpdate>CURRENT_TIMESTAMP</OnUpdate>
+      <Position>14</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="469" parent="297" name="is_deleted">
+      <Comment>是否已删除，0：未删除，1：已删除</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>15</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <index id="470" parent="297" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <index id="471" parent="297" name="serve_provider_phone_type_uindex">
+      <ColNames>phone
+type</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="472" parent="297" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <key id="473" parent="297" name="serve_provider_phone_type_uindex">
+      <UnderlyingIndexName>serve_provider_phone_type_uindex</UnderlyingIndexName>
+    </key>
+    <column id="474" parent="298" name="id">
+      <Comment>服务人员/机构id</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="475" parent="298" name="city_code">
+      <Comment>城市码</Comment>
+      <DefaultExpression>&apos;&apos;</DefaultExpression>
+      <Position>2</Position>
+      <StoredType>varchar(20)|0s</StoredType>
+    </column>
+    <column id="476" parent="298" name="city_name">
+      <Comment>城市名称</Comment>
+      <Position>3</Position>
+      <StoredType>varchar(64)|0s</StoredType>
+    </column>
+    <column id="477" parent="298" name="lon">
+      <Comment>经度</Comment>
+      <Position>4</Position>
+      <StoredType>double(10,5 digit)|0s</StoredType>
+    </column>
+    <column id="478" parent="298" name="lat">
+      <Comment>纬度</Comment>
+      <Position>5</Position>
+      <StoredType>double(10,5 digit)|0s</StoredType>
+    </column>
+    <column id="479" parent="298" name="intention_scope">
+      <Comment>意向单范围</Comment>
+      <Position>6</Position>
+      <StoredType>varchar(100)|0s</StoredType>
+    </column>
+    <column id="480" parent="298" name="have_skill">
+      <Comment>是否有技能</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <Position>7</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="481" parent="298" name="can_pick_up">
+      <Comment>是否可以接单，-0：关闭接单，1：开启接单</Comment>
+      <DefaultExpression>-1</DefaultExpression>
+      <Position>8</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="482" parent="298" name="create_time">
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <Position>9</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="483" parent="298" name="update_time">
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <OnUpdate>CURRENT_TIMESTAMP</OnUpdate>
+      <Position>10</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="484" parent="298" name="is_deleted">
+      <DefaultExpression>0</DefaultExpression>
+      <Position>11</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <index id="485" parent="298" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="486" parent="298" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="487" parent="299" name="id">
+      <Comment>服务人员或机构同步表</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="488" parent="299" name="serve_item_ids">
+      <Comment>技能列表</Comment>
+      <Position>2</Position>
+      <StoredType>json|0s</StoredType>
+    </column>
+    <column id="489" parent="299" name="serve_provider_type">
+      <Comment>服务者类型，2：服务人员，3：机构人员</Comment>
+      <Position>3</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="490" parent="299" name="lon">
+      <Comment>经度</Comment>
+      <Position>4</Position>
+      <StoredType>double(10,5 digit)|0s</StoredType>
+    </column>
+    <column id="491" parent="299" name="lat">
+      <Comment>纬度</Comment>
+      <Position>5</Position>
+      <StoredType>double(10,5 digit)|0s</StoredType>
+    </column>
+    <column id="492" parent="299" name="city_code">
+      <Comment>城市编码</Comment>
+      <Position>6</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="493" parent="299" name="pick_up">
+      <Comment>接单开关1，：接单开启，0：接单关闭</Comment>
+      <Position>7</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="494" parent="299" name="evaluation_score">
+      <Comment>评分,默认50分</Comment>
+      <DefaultExpression>50</DefaultExpression>
+      <Position>8</Position>
+      <StoredType>double|0s</StoredType>
+    </column>
+    <column id="495" parent="299" name="setting_status">
+      <Comment>首次设置状态，0：未完成，1：已完成设置</Comment>
+      <Position>9</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="496" parent="299" name="status">
+      <Comment>状态，0：正常，1：冻结</Comment>
+      <NotNull>1</NotNull>
+      <Position>10</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <index id="497" parent="299" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="498" parent="299" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="499" parent="300" name="id">
+      <Comment>主键</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="500" parent="300" name="serve_provider_id">
+      <Comment>服务人员/机构id</Comment>
+      <Position>2</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="501" parent="300" name="serve_provider_type">
+      <Comment>类型，2：服务人员，3：服务机构</Comment>
+      <Position>3</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="502" parent="300" name="serve_type_id">
+      <Comment>服务类型id</Comment>
+      <Position>4</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="503" parent="300" name="serve_type_name">
+      <Comment>服务类型名称</Comment>
+      <Position>5</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="504" parent="300" name="serve_item_id">
+      <Comment>服务项id</Comment>
+      <Position>6</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="505" parent="300" name="serve_item_name">
+      <Comment>服务项名称</Comment>
+      <Position>7</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="506" parent="300" name="create_time">
+      <Comment>创建时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>8</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="507" parent="300" name="update_time">
+      <Comment>更新时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <OnUpdate>CURRENT_TIMESTAMP</OnUpdate>
+      <Position>9</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="508" parent="300" name="is_delete">
+      <Comment>是否已删除，0：未删除，1：已删除</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>10</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <index id="509" parent="300" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="510" parent="300" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="511" parent="301" name="id">
+      <Comment>服务人员id</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="512" parent="301" name="name">
+      <Comment>姓名</Comment>
+      <Position>2</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="513" parent="301" name="id_card_no">
+      <Comment>身份证号</Comment>
+      <Position>3</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="514" parent="301" name="front_img">
+      <Comment>身份证正面</Comment>
+      <Position>4</Position>
+      <StoredType>varchar(100)|0s</StoredType>
+    </column>
+    <column id="515" parent="301" name="back_img">
+      <Comment>身份证反面</Comment>
+      <Position>5</Position>
+      <StoredType>varchar(100)|0s</StoredType>
+    </column>
+    <column id="516" parent="301" name="certification_material">
+      <Comment>证明资料</Comment>
+      <Position>6</Position>
+      <StoredType>varchar(100)|0s</StoredType>
+    </column>
+    <column id="517" parent="301" name="certification_status">
+      <Comment>认证状态，0：初始态，1：认证中，2：认证成功，3认证失败</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>7</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="518" parent="301" name="certification_time">
+      <Comment>认证时间</Comment>
+      <Position>8</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="519" parent="301" name="create_time">
+      <Comment>创建时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>9</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="520" parent="301" name="update_time">
+      <Comment>更新时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <OnUpdate>CURRENT_TIMESTAMP</OnUpdate>
+      <Position>10</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <index id="521" parent="301" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="522" parent="301" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="523" parent="302" name="id">
+      <Comment>主键</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="524" parent="302" name="serve_provider_id">
+      <Comment>服务人员id</Comment>
+      <Position>2</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="525" parent="302" name="name">
+      <Comment>姓名</Comment>
+      <Position>3</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="526" parent="302" name="id_card_no">
+      <Comment>身份证号</Comment>
+      <Position>4</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="527" parent="302" name="front_img">
+      <Comment>身份证正面</Comment>
+      <Position>5</Position>
+      <StoredType>varchar(100)|0s</StoredType>
+    </column>
+    <column id="528" parent="302" name="back_img">
+      <Comment>身份证反面</Comment>
+      <Position>6</Position>
+      <StoredType>varchar(100)|0s</StoredType>
+    </column>
+    <column id="529" parent="302" name="certification_material">
+      <Comment>证明资料</Comment>
+      <Position>7</Position>
+      <StoredType>varchar(100)|0s</StoredType>
+    </column>
+    <column id="530" parent="302" name="audit_status">
+      <Comment>审核状态，0：未审核，1：已审核</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <Position>8</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="531" parent="302" name="auditor_id">
+      <Comment>审核人id</Comment>
+      <Position>9</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="532" parent="302" name="auditor_name">
+      <Comment>审核人姓名</Comment>
+      <Position>10</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="533" parent="302" name="audit_time">
+      <Comment>审核时间</Comment>
+      <Position>11</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="534" parent="302" name="certification_status">
+      <Comment>认证状态，1：认证中，2：认证成功，3认证失败</Comment>
+      <DefaultExpression>1</DefaultExpression>
+      <Position>12</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="535" parent="302" name="reject_reason">
+      <Comment>驳回原因</Comment>
+      <Position>13</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="536" parent="302" name="create_time">
+      <Comment>创建时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <Position>14</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="537" parent="302" name="update_time">
+      <Comment>更新时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <OnUpdate>CURRENT_TIMESTAMP</OnUpdate>
+      <Position>15</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <index id="538" parent="302" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="539" parent="302" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="540" parent="303" name="parent_code">
+      <Comment>上级归属</Comment>
+      <Position>1</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="541" parent="303" name="type">
+      <Comment>类型，1：省，2：市</Comment>
+      <Position>2</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="542" parent="303" name="city_name">
+      <Comment>城市名称</Comment>
+      <Position>3</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="543" parent="303" name="city_code">
+      <Comment>城市编码</Comment>
+      <Position>4</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="544" parent="303" name="sort_num">
+      <Comment>排序字段</Comment>
+      <Position>5</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="545" parent="303" name="pinyin_initial">
+      <Comment>城市名称拼音首字母</Comment>
+      <Position>6</Position>
+      <StoredType>varchar(10)|0s</StoredType>
+    </column>
+    <column id="546" parent="303" name="id">
+      <NotNull>1</NotNull>
+      <Position>7</Position>
+      <StoredType>varchar(64)|0s</StoredType>
+    </column>
+    <index id="547" parent="303" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="548" parent="303" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="549" parent="304" name="id">
+      <Comment>区域id</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="550" parent="304" name="city_code">
+      <Comment>城市编码</Comment>
+      <NotNull>1</NotNull>
+      <Position>2</Position>
+      <StoredType>varchar(10)|0s</StoredType>
+      <CollationName>utf8mb4_general_ci</CollationName>
+    </column>
+    <column id="551" parent="304" name="staff_receive_order_max">
+      <Comment>（个体）接单量限制</Comment>
+      <DefaultExpression>10</DefaultExpression>
+      <Position>3</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="552" parent="304" name="institution_receive_order_max">
+      <Comment>（企业）接单量限制值</Comment>
+      <DefaultExpression>100</DefaultExpression>
+      <Position>4</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="553" parent="304" name="staff_serve_radius">
+      <Comment>（个体）服务范围半径</Comment>
+      <DefaultExpression>50</DefaultExpression>
+      <Position>5</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="554" parent="304" name="institution_serve_radius">
+      <Comment>（企业）服务范围半径</Comment>
+      <DefaultExpression>200</DefaultExpression>
+      <Position>6</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="555" parent="304" name="diversion_interval">
+      <Comment>分流间隔（单位分钟），即下单时间与服务预计开始时间的间隔</Comment>
+      <Position>7</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="556" parent="304" name="seize_timeout_interval">
+      <Comment>抢单超时时间间隔（单位分钟），从支付成功进入抢单后超过当前时间抢单派单同步进行</Comment>
+      <Position>8</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="557" parent="304" name="dispatch_strategy">
+      <Comment>派单策略，1：距离优先策略，2：评分优先策略，3：接单量优先策略</Comment>
+      <Position>9</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="558" parent="304" name="dispatch_per_round_interval">
+      <Comment>派单每轮时间间隔</Comment>
+      <Position>10</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="559" parent="304" name="create_time">
+      <Comment>创建时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <Position>11</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="560" parent="304" name="update_time">
+      <Comment>更新时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <OnUpdate>CURRENT_TIMESTAMP</OnUpdate>
+      <Position>12</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="561" parent="304" name="create_by">
+      <Comment>创建者</Comment>
+      <Position>13</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="562" parent="304" name="update_by">
+      <Comment>更新者</Comment>
+      <Position>14</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <index id="563" parent="304" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="564" parent="304" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="565" parent="305" name="id">
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="566" parent="305" name="username">
+      <Position>2</Position>
+      <StoredType>varchar(32)|0s</StoredType>
+    </column>
+    <column id="567" parent="305" name="avatar">
+      <Position>3</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="568" parent="305" name="name">
+      <Position>4</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="569" parent="305" name="phone">
+      <Position>5</Position>
+      <StoredType>varchar(14)|0s</StoredType>
+    </column>
+    <column id="570" parent="305" name="password">
+      <Position>6</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="571" parent="305" name="status">
+      <Position>7</Position>
+      <StoredType>tinyint|0s</StoredType>
+    </column>
+    <column id="572" parent="305" name="create_time">
+      <Position>8</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="573" parent="305" name="update_time">
+      <Position>9</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="574" parent="305" name="create_by">
+      <Position>10</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="575" parent="305" name="update_by">
+      <Position>11</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="576" parent="305" name="is_deleted">
+      <Position>12</Position>
+      <StoredType>tinyint|0s</StoredType>
+    </column>
+    <column id="577" parent="306" name="id">
+      <Comment>区域id</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="578" parent="306" name="city_code">
+      <Comment>城市编码</Comment>
+      <NotNull>1</NotNull>
+      <Position>2</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="579" parent="306" name="name">
+      <Comment>区域名称</Comment>
+      <NotNull>1</NotNull>
+      <Position>3</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="580" parent="306" name="manager_name">
+      <Comment>负责人名称</Comment>
+      <Position>4</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="581" parent="306" name="manager_phone">
+      <Comment>负责人电话</Comment>
+      <Position>5</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="582" parent="306" name="active_status">
+      <Comment>是否启用，0草稿,1禁用，2启用</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>6</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="583" parent="306" name="sort_num">
+      <Comment>排序字段</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>7</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="584" parent="306" name="create_time">
+      <Comment>创建时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>8</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="585" parent="306" name="update_time">
+      <Comment>更新时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <OnUpdate>CURRENT_TIMESTAMP</OnUpdate>
+      <Position>9</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="586" parent="306" name="create_by">
+      <Comment>创建者</Comment>
+      <Position>10</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="587" parent="306" name="update_by">
+      <Comment>更新者</Comment>
+      <Position>11</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <index id="588" parent="306" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <index id="589" parent="306" name="城市编码唯一">
+      <ColNames>city_code</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="590" parent="306" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <key id="591" parent="306" name="城市编码唯一">
+      <UnderlyingIndexName>城市编码唯一</UnderlyingIndexName>
+    </key>
+    <column id="592" parent="307" name="id">
+      <Comment>服务id</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="593" parent="307" name="serve_item_id">
+      <Comment>服务项id</Comment>
+      <NotNull>1</NotNull>
+      <Position>2</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="594" parent="307" name="region_id">
+      <Comment>区域id</Comment>
+      <NotNull>1</NotNull>
+      <Position>3</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="595" parent="307" name="city_code">
+      <Comment>城市编码</Comment>
+      <NotNull>1</NotNull>
+      <Position>4</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="596" parent="307" name="sale_status">
+      <Comment>售卖状态，0：草稿，1下架，2上架</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>5</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="597" parent="307" name="price">
+      <Comment>价格</Comment>
+      <NotNull>1</NotNull>
+      <Position>6</Position>
+      <StoredType>decimal(10,2 digit)|0s</StoredType>
+    </column>
+    <column id="598" parent="307" name="is_hot">
+      <Comment>是否为热门，0非热门，1热门</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>7</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="599" parent="307" name="hot_time_stamp">
+      <Comment>更新为热门的时间戳</Comment>
+      <Position>8</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="600" parent="307" name="create_time">
+      <Comment>创建时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>9</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="601" parent="307" name="update_time">
+      <Comment>更新时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <OnUpdate>CURRENT_TIMESTAMP</OnUpdate>
+      <Position>10</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="602" parent="307" name="create_by">
+      <Comment>创建者</Comment>
+      <Position>11</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="603" parent="307" name="update_by">
+      <Comment>更新者</Comment>
+      <Position>12</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <index id="604" parent="307" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <index id="605" parent="307" name="服务id">
+      <ColNames>serve_item_id</ColNames>
+      <Type>btree</Type>
+    </index>
+    <index id="606" parent="307" name="区域id">
+      <ColNames>region_id</ColNames>
+      <Type>btree</Type>
+    </index>
+    <key id="607" parent="307" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="608" parent="308" name="id">
+      <Comment>服务项id</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="609" parent="308" name="code">
+      <Comment>服务编码</Comment>
+      <NotNull>1</NotNull>
+      <Position>2</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="610" parent="308" name="serve_type_id">
+      <Comment>服务类型id</Comment>
+      <NotNull>1</NotNull>
+      <Position>3</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="611" parent="308" name="name">
+      <Comment>服务名称</Comment>
+      <NotNull>1</NotNull>
+      <Position>4</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="612" parent="308" name="serve_item_icon">
+      <Comment>服务图标</Comment>
+      <NotNull>1</NotNull>
+      <Position>5</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="613" parent="308" name="img">
+      <Comment>服务图片</Comment>
+      <NotNull>1</NotNull>
+      <Position>6</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="614" parent="308" name="unit">
+      <Comment>服务数量单位</Comment>
+      <NotNull>1</NotNull>
+      <Position>7</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="615" parent="308" name="description">
+      <Comment>服务描述</Comment>
+      <NotNull>1</NotNull>
+      <Position>8</Position>
+      <StoredType>varchar(500)|0s</StoredType>
+    </column>
+    <column id="616" parent="308" name="detail_img">
+      <Comment>服务详图</Comment>
+      <NotNull>1</NotNull>
+      <Position>9</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="617" parent="308" name="reference_price">
+      <Comment>参考价格</Comment>
+      <NotNull>1</NotNull>
+      <Position>10</Position>
+      <StoredType>decimal(10,2 digit)|0s</StoredType>
+    </column>
+    <column id="618" parent="308" name="sort_num">
+      <Comment>排序字段</Comment>
+      <Position>11</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="619" parent="308" name="active_status">
+      <Comment>活动状态，0：草稿，1禁用，2启用</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>12</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="620" parent="308" name="create_time">
+      <Comment>创建时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>13</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="621" parent="308" name="update_time">
+      <Comment>更新时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <OnUpdate>CURRENT_TIMESTAMP</OnUpdate>
+      <Position>14</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="622" parent="308" name="create_by">
+      <Comment>创建者</Comment>
+      <Position>15</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="623" parent="308" name="update_by">
+      <Comment>更新者</Comment>
+      <Position>16</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <index id="624" parent="308" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <index id="625" parent="308" name="名称唯一">
+      <ColNames>name</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <index id="626" parent="308" name="类型id">
+      <ColNames>serve_type_id</ColNames>
+      <Type>btree</Type>
+    </index>
+    <key id="627" parent="308" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <key id="628" parent="308" name="名称唯一">
+      <UnderlyingIndexName>名称唯一</UnderlyingIndexName>
+    </key>
+    <column id="629" parent="309" name="id">
+      <Comment>服务id</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="630" parent="309" name="serve_item_name">
+      <Comment>服务项名称</Comment>
+      <NotNull>1</NotNull>
+      <Position>2</Position>
+      <StoredType>varchar(100)|0s</StoredType>
+    </column>
+    <column id="631" parent="309" name="serve_type_id">
+      <Comment>服务类型id</Comment>
+      <NotNull>1</NotNull>
+      <Position>3</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="632" parent="309" name="serve_item_id">
+      <Comment>服务项id</Comment>
+      <NotNull>1</NotNull>
+      <Position>4</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="633" parent="309" name="city_code">
+      <Comment>城市编码</Comment>
+      <Position>5</Position>
+      <StoredType>varchar(20)|0s</StoredType>
+    </column>
+    <column id="634" parent="309" name="price">
+      <Comment>价格</Comment>
+      <Position>6</Position>
+      <StoredType>decimal(10,2 digit)|0s</StoredType>
+    </column>
+    <column id="635" parent="309" name="is_hot">
+      <Comment>是否为热门，0非热门，1热门</Comment>
+      <Position>7</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="636" parent="309" name="hot_time_stamp">
+      <Comment>更新为热门的时间戳</Comment>
+      <Position>8</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="637" parent="309" name="serve_item_sort_num">
+      <Comment>服务项排序字段</Comment>
+      <Position>9</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="638" parent="309" name="serve_type_sort_num">
+      <Comment>服务类型排序字段</Comment>
+      <Position>10</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="639" parent="309" name="serve_type_name">
+      <Comment>服务类型名称</Comment>
+      <Position>11</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="640" parent="309" name="serve_type_img">
+      <Comment>服务类型图片</Comment>
+      <Position>12</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="641" parent="309" name="serve_type_icon">
+      <Comment>服务类型icon</Comment>
+      <Position>13</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="642" parent="309" name="unit">
+      <Comment>服务数量单位</Comment>
+      <Position>14</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="643" parent="309" name="detail_img">
+      <Comment>服务项详情图片</Comment>
+      <Position>15</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="644" parent="309" name="serve_item_img">
+      <Comment>服务项图片</Comment>
+      <Position>16</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="645" parent="309" name="serve_item_icon">
+      <Comment>服务项图标</Comment>
+      <Position>17</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <index id="646" parent="309" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="647" parent="309" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="648" parent="310" name="id">
+      <Comment>服务类型id</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="649" parent="310" name="code">
+      <Comment>服务类型编码</Comment>
+      <NotNull>1</NotNull>
+      <Position>2</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="650" parent="310" name="name">
+      <Comment>服务类型名称</Comment>
+      <NotNull>1</NotNull>
+      <Position>3</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="651" parent="310" name="serve_type_icon">
+      <Comment>服务类型图标</Comment>
+      <NotNull>1</NotNull>
+      <Position>4</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="652" parent="310" name="img">
+      <Comment>服务类型图片</Comment>
+      <NotNull>1</NotNull>
+      <Position>5</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="653" parent="310" name="sort_num">
+      <Comment>排序字段</Comment>
+      <Position>6</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="654" parent="310" name="active_status">
+      <Comment>是否启用，0草稿,1禁用，2启用</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>7</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="655" parent="310" name="create_time">
+      <Comment>创建时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>8</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="656" parent="310" name="update_time">
+      <Comment>更新时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <OnUpdate>CURRENT_TIMESTAMP</OnUpdate>
+      <Position>9</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="657" parent="310" name="create_by">
+      <Comment>创建者</Comment>
+      <Position>10</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="658" parent="310" name="update_by">
+      <Comment>更新者</Comment>
+      <Position>11</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <index id="659" parent="310" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <index id="660" parent="310" name="名称唯一">
+      <ColNames>name</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="661" parent="310" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <key id="662" parent="310" name="名称唯一">
+      <UnderlyingIndexName>名称唯一</UnderlyingIndexName>
+    </key>
+    <column id="663" parent="311" name="id">
+      <Comment>活动id</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="664" parent="311" name="name">
+      <Comment>活动名称</Comment>
+      <DefaultExpression>&apos;0&apos;</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>2</Position>
+      <StoredType>varchar(100)|0s</StoredType>
+    </column>
+    <column id="665" parent="311" name="type">
+      <Comment>优惠券类型，1：满减，2：折扣</Comment>
+      <NotNull>1</NotNull>
+      <Position>3</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="666" parent="311" name="amount_condition">
+      <Comment>使用条件，0：表示无门槛，其他值：最低消费金额</Comment>
+      <NotNull>1</NotNull>
+      <Position>4</Position>
+      <StoredType>decimal(10,2 digit)|0s</StoredType>
+    </column>
+    <column id="667" parent="311" name="discount_rate">
+      <Comment>折扣率，折扣类型的折扣率，8折就是存80</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>5</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="668" parent="311" name="discount_amount">
+      <Comment>优惠金额，满减或无门槛的优惠金额</Comment>
+      <Position>6</Position>
+      <StoredType>decimal(10,2 digit)|0s</StoredType>
+    </column>
+    <column id="669" parent="311" name="validity_days">
+      <Comment>优惠券有效期天数，0：表示有效期是指定有效期的</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>7</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="670" parent="311" name="distribute_start_time">
+      <Comment>发放开始时间</Comment>
+      <NotNull>1</NotNull>
+      <Position>8</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="671" parent="311" name="distribute_end_time">
+      <Comment>发放结束时间</Comment>
+      <NotNull>1</NotNull>
+      <Position>9</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="672" parent="311" name="status">
+      <Comment>活动状态，1：待生效，2：进行中，3：已失效 4：作废</Comment>
+      <NotNull>1</NotNull>
+      <Position>10</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="673" parent="311" name="total_num">
+      <Comment>发放数量，0：表示无限量，其他正数表示最大发放量</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>11</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="674" parent="311" name="create_time">
+      <Comment>创建时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>12</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="675" parent="311" name="update_time">
+      <Comment>更新时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <OnUpdate>CURRENT_TIMESTAMP</OnUpdate>
+      <Position>13</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="676" parent="311" name="create_by">
+      <Comment>创建人</Comment>
+      <Position>14</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="677" parent="311" name="update_by">
+      <Comment>更新人</Comment>
+      <Position>15</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="678" parent="311" name="is_deleted">
+      <Comment>逻辑删除</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>16</Position>
+      <StoredType>tinyint|0s</StoredType>
+    </column>
+    <column id="679" parent="311" name="stock_num">
+      <Comment>当前库存(创建更新活动的时候需要设置成和total_num一致)</Comment>
+      <Position>17</Position>
+      <StoredType>int unsigned|0s</StoredType>
+    </column>
+    <index id="680" parent="311" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="681" parent="311" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="682" parent="312" name="id">
+      <Comment>优惠券id</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="683" parent="312" name="name">
+      <Comment>优惠券名称</Comment>
+      <NotNull>1</NotNull>
+      <Position>2</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="684" parent="312" name="user_id">
+      <Comment>优惠券的拥有者</Comment>
+      <NotNull>1</NotNull>
+      <Position>3</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="685" parent="312" name="user_name">
+      <Comment>用户姓名</Comment>
+      <Position>4</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="686" parent="312" name="activity_id">
+      <Comment>活动id</Comment>
+      <NotNull>1</NotNull>
+      <Position>5</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="687" parent="312" name="type">
+      <Comment>使用类型，1：满减，2：折扣</Comment>
+      <NotNull>1</NotNull>
+      <Position>6</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="688" parent="312" name="discount_rate">
+      <Comment>折扣</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <Position>7</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="689" parent="312" name="discount_amount">
+      <Comment>优惠金额</Comment>
+      <Position>8</Position>
+      <StoredType>decimal(10,2 digit)|0s</StoredType>
+    </column>
+    <column id="690" parent="312" name="amount_condition">
+      <Comment>满减金额</Comment>
+      <NotNull>1</NotNull>
+      <Position>9</Position>
+      <StoredType>decimal(10,2 digit)|0s</StoredType>
+    </column>
+    <column id="691" parent="312" name="validity_time">
+      <Comment>有效期</Comment>
+      <Position>10</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="692" parent="312" name="use_time">
+      <Comment>使用时间</Comment>
+      <Position>11</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="693" parent="312" name="status">
+      <Comment>优惠券状态，1:未使用，2:已使用，3:已过期</Comment>
+      <NotNull>1</NotNull>
+      <Position>12</Position>
+      <StoredType>tinyint|0s</StoredType>
+    </column>
+    <column id="694" parent="312" name="orders_id">
+      <Comment>订单id</Comment>
+      <Position>13</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="695" parent="312" name="create_time">
+      <Comment>创建时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>14</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="696" parent="312" name="update_time">
+      <Comment>更新时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <OnUpdate>CURRENT_TIMESTAMP</OnUpdate>
+      <Position>15</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="697" parent="312" name="is_deleted">
+      <Comment>逻辑删除</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>16</Position>
+      <StoredType>tinyint|0s</StoredType>
+    </column>
+    <index id="698" parent="312" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <index id="699" parent="312" name="user_activity_index">
+      <ColNames>user_id
+activity_id</ColNames>
+      <Comment>唯一索引约束</Comment>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <index id="700" parent="312" name="user_my_query_index">
+      <ColNames>user_id
+status</ColNames>
+      <Comment>用户查询我的优惠券快捷索引</Comment>
+      <Type>btree</Type>
+    </index>
+    <key id="701" parent="312" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <key id="702" parent="312" name="user_activity_index">
+      <UnderlyingIndexName>user_activity_index</UnderlyingIndexName>
+    </key>
+    <column id="703" parent="313" name="id">
+      <Comment>回退记录id</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="704" parent="313" name="coupon_id">
+      <Comment>优惠券id</Comment>
+      <NotNull>1</NotNull>
+      <Position>2</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="705" parent="313" name="user_id">
+      <Comment>用户id</Comment>
+      <NotNull>1</NotNull>
+      <Position>3</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="706" parent="313" name="use_back_time">
+      <Comment>回退时间</Comment>
+      <NotNull>1</NotNull>
+      <Position>4</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="707" parent="313" name="write_off_time">
+      <Comment>核销时间</Comment>
+      <Position>5</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <index id="708" parent="313" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="709" parent="313" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="710" parent="314" name="id">
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="711" parent="314" name="coupon_id">
+      <Comment>优惠券id</Comment>
+      <NotNull>1</NotNull>
+      <Position>2</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="712" parent="314" name="user_id">
+      <Comment>用户id</Comment>
+      <NotNull>1</NotNull>
+      <Position>3</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="713" parent="314" name="orders_id">
+      <Comment>核销时使用的订单号</Comment>
+      <NotNull>1</NotNull>
+      <Position>4</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="714" parent="314" name="activity_id">
+      <Comment>活动id</Comment>
+      <NotNull>1</NotNull>
+      <Position>5</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="715" parent="314" name="write_off_time">
+      <Comment>核销时间</Comment>
+      <NotNull>1</NotNull>
+      <Position>6</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="716" parent="314" name="write_off_man_name">
+      <Comment>核销人姓名</Comment>
+      <NotNull>1</NotNull>
+      <Position>7</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <index id="717" parent="314" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="718" parent="314" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="719" parent="315" name="id">
+      <Comment>服务单id，和</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="720" parent="315" name="serve_provider_id">
+      <Comment>服务人员或服务机构id</Comment>
+      <Position>2</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="721" parent="315" name="serve_provider_type">
+      <Comment>服务者类型，2：服务端服务，3：机构端服务</Comment>
+      <Position>3</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="722" parent="315" name="institution_staff_id">
+      <Comment>机构服务人员id</Comment>
+      <Position>4</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="723" parent="315" name="institution_staff_name">
+      <Comment>机构服务人员名称</Comment>
+      <Position>5</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="724" parent="315" name="institution_name">
+      <Comment>机构名称</Comment>
+      <Position>6</Position>
+      <StoredType>varchar(100)|0s</StoredType>
+    </column>
+    <column id="725" parent="315" name="orders_origin_type">
+      <Comment>订单来源类型，1：抢单，2：派单</Comment>
+      <Position>7</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="726" parent="315" name="contacts_name">
+      <Comment>客户姓名</Comment>
+      <Position>8</Position>
+      <StoredType>varchar(30)|0s</StoredType>
+    </column>
+    <column id="727" parent="315" name="contacts_phone">
+      <Comment>客户电话</Comment>
+      <Position>9</Position>
+      <StoredType>varchar(20)|0s</StoredType>
+    </column>
+    <column id="728" parent="315" name="serve_address">
+      <Comment>服务地址</Comment>
+      <Position>10</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="729" parent="315" name="city_code">
+      <Comment>城市编码</Comment>
+      <Position>11</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="730" parent="315" name="serve_type_id">
+      <Comment>服务分类id</Comment>
+      <Position>12</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="731" parent="315" name="serve_type_name">
+      <Comment>服务分裂名称</Comment>
+      <Position>13</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="732" parent="315" name="serve_start_time">
+      <Comment>预约时间</Comment>
+      <Position>14</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="733" parent="315" name="serve_item_name">
+      <Comment>服务项名称</Comment>
+      <Position>15</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="734" parent="315" name="serve_item_id">
+      <Comment>服务项id</Comment>
+      <Position>16</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="735" parent="315" name="serve_item_img">
+      <Comment>服务图片</Comment>
+      <Position>17</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="736" parent="315" name="serve_status">
+      <Comment>服务单状态，3：服务完成，4：订单关闭</Comment>
+      <Position>18</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="737" parent="315" name="serve_provider_staff_name">
+      <Comment>服务人姓名</Comment>
+      <Position>19</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="738" parent="315" name="serve_provider_staff_phone">
+      <Comment>服务人手机号</Comment>
+      <Position>20</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="739" parent="315" name="canceler_name">
+      <Comment>取消人姓名</Comment>
+      <Position>21</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="740" parent="315" name="cancel_time">
+      <Comment>退款时间</Comment>
+      <Position>22</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="741" parent="315" name="cancel_reason">
+      <Comment>退款原因</Comment>
+      <Position>23</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="742" parent="315" name="real_serve_start_time">
+      <Comment>实际服务开始时间</Comment>
+      <Position>24</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="743" parent="315" name="real_serve_end_time">
+      <Comment>实际服务完结时间</Comment>
+      <Position>25</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="744" parent="315" name="serve_before_imgs">
+      <Comment>服务前照片</Comment>
+      <Position>26</Position>
+      <StoredType>json|0s</StoredType>
+    </column>
+    <column id="745" parent="315" name="serve_after_imgs">
+      <Comment>服务后照片</Comment>
+      <Position>27</Position>
+      <StoredType>json|0s</StoredType>
+    </column>
+    <column id="746" parent="315" name="serve_before_illustrate">
+      <Comment>服务前说明</Comment>
+      <Position>28</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="747" parent="315" name="serve_after_illustrate">
+      <Comment>服务后说明</Comment>
+      <Position>29</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="748" parent="315" name="orders_amount">
+      <Comment>订单金额</Comment>
+      <Position>30</Position>
+      <StoredType>decimal(10,2 digit)|0s</StoredType>
+    </column>
+    <column id="749" parent="315" name="pur_num">
+      <Comment>购买数量</Comment>
+      <Position>31</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="750" parent="315" name="serve_num">
+      <Comment>服务数量</Comment>
+      <Position>32</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="751" parent="315" name="unit">
+      <Comment>单位</Comment>
+      <Position>33</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="752" parent="315" name="display">
+      <Comment>服务端/机构端是否展示，1：展示，0：隐藏</Comment>
+      <DefaultExpression>1</DefaultExpression>
+      <Position>34</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="753" parent="315" name="is_deleted">
+      <Comment>是否是逻辑删除</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <Position>35</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="754" parent="315" name="update_by">
+      <Comment>更新人</Comment>
+      <Position>36</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="755" parent="315" name="sort_time">
+      <Comment>排序时间，服务单状态为服务完成，该字段是完成时间；服务单状态为订单关闭，该时间为退款时间</Comment>
+      <Position>37</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="756" parent="315" name="update_time">
+      <Comment>更新时间</Comment>
+      <Position>38</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <index id="757" parent="315" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <index id="758" parent="315" name="list_query_index">
+      <ColNames>serve_provider_id
+sort_time
+serve_status
+id</ColNames>
+      <Type>btree</Type>
+    </index>
+    <key id="759" parent="315" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="760" parent="316" name="id">
+      <Comment>订单id</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="761" parent="316" name="user_id">
+      <Comment>订单所属人</Comment>
+      <NotNull>1</NotNull>
+      <Position>2</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="762" parent="316" name="serve_type_id">
+      <Comment>服务类型id</Comment>
+      <Position>3</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="763" parent="316" name="serve_provider_id">
+      <Comment>服务人</Comment>
+      <Position>4</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="764" parent="316" name="serve_provider_type">
+      <Comment>服务人类型，2：服务人员，3：机构</Comment>
+      <Position>5</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="765" parent="316" name="serve_item_id">
+      <Comment>服务项id</Comment>
+      <NotNull>1</NotNull>
+      <Position>6</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="766" parent="316" name="serve_id">
+      <Comment>服务id</Comment>
+      <NotNull>1</NotNull>
+      <Position>7</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="767" parent="316" name="city_code">
+      <Comment>城市编码</Comment>
+      <NotNull>1</NotNull>
+      <Position>8</Position>
+      <StoredType>varchar(20)|0s</StoredType>
+    </column>
+    <column id="768" parent="316" name="serve_type_name">
+      <Comment>服务类型名称</Comment>
+      <Position>9</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="769" parent="316" name="serve_item_name">
+      <Comment>服务项名称</Comment>
+      <Position>10</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="770" parent="316" name="serve_item_img">
+      <Comment>服务项图片</Comment>
+      <Position>11</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="771" parent="316" name="unit">
+      <Comment>服务单位</Comment>
+      <Position>12</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="772" parent="316" name="orders_status">
+      <Comment>订单状态，500：订单完成，600：已取消，700：已关闭</Comment>
+      <NotNull>1</NotNull>
+      <Position>13</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="773" parent="316" name="pay_status">
+      <Comment>支付状态，1：支付成功，2：已关闭</Comment>
+      <Position>14</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="774" parent="316" name="refund_status">
+      <Comment>退款状态</Comment>
+      <Position>15</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="775" parent="316" name="trade_finish_time">
+      <Comment>订单完成时间</Comment>
+      <Position>16</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="776" parent="316" name="trading_channel">
+      <Comment>支付渠道，ALI_PAY：支付宝，WECHAT_PAY：微信</Comment>
+      <Position>17</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="777" parent="316" name="third_order_id">
+      <Comment>支付流水</Comment>
+      <Position>18</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="778" parent="316" name="dispatch_time">
+      <Comment>派单时间</Comment>
+      <Position>19</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="779" parent="316" name="price">
+      <Comment>单价</Comment>
+      <NotNull>1</NotNull>
+      <Position>20</Position>
+      <StoredType>decimal(10,2 digit)|0s</StoredType>
+    </column>
+    <column id="780" parent="316" name="pur_num">
+      <Comment>购买数量</Comment>
+      <DefaultExpression>1</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>21</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="781" parent="316" name="total_amount">
+      <Comment>订单总金额</Comment>
+      <NotNull>1</NotNull>
+      <Position>22</Position>
+      <StoredType>decimal(10,2 digit)|0s</StoredType>
+    </column>
+    <column id="782" parent="316" name="real_pay_amount">
+      <Comment>实际支付金额</Comment>
+      <NotNull>1</NotNull>
+      <Position>23</Position>
+      <StoredType>decimal(10,2 digit)|0s</StoredType>
+    </column>
+    <column id="783" parent="316" name="third_refund_order_id">
+      <Comment>退款流水</Comment>
+      <Position>24</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="784" parent="316" name="canceler_name">
+      <Comment>取消人姓名</Comment>
+      <Position>25</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="785" parent="316" name="discount_amount">
+      <Comment>优惠金额</Comment>
+      <NotNull>1</NotNull>
+      <Position>26</Position>
+      <StoredType>decimal(10,2 digit)|0s</StoredType>
+    </column>
+    <column id="786" parent="316" name="serve_address">
+      <Comment>服务详细地址</Comment>
+      <NotNull>1</NotNull>
+      <Position>27</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="787" parent="316" name="contacts_phone">
+      <Comment>联系人手机号</Comment>
+      <NotNull>1</NotNull>
+      <Position>28</Position>
+      <StoredType>varchar(20)|0s</StoredType>
+    </column>
+    <column id="788" parent="316" name="contacts_name">
+      <Comment>联系人姓名</Comment>
+      <NotNull>1</NotNull>
+      <Position>29</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="789" parent="316" name="serve_provider_staff_name">
+      <Comment>服务人姓名</Comment>
+      <Position>30</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="790" parent="316" name="serve_provider_staff_phone">
+      <Comment>服务人手机号</Comment>
+      <Position>31</Position>
+      <StoredType>varchar(20)|0s</StoredType>
+    </column>
+    <column id="791" parent="316" name="institution_name">
+      <Comment>机构名称</Comment>
+      <Position>32</Position>
+      <StoredType>varchar(100)|0s</StoredType>
+    </column>
+    <column id="792" parent="316" name="institution_phone">
+      <Comment>机构电话</Comment>
+      <Position>33</Position>
+      <StoredType>varchar(20)|0s</StoredType>
+    </column>
+    <column id="793" parent="316" name="place_order_time">
+      <Comment>下单时间</Comment>
+      <Position>34</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="794" parent="316" name="serve_start_time">
+      <Comment>服务开始时间</Comment>
+      <NotNull>1</NotNull>
+      <Position>35</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="795" parent="316" name="serve_end_time">
+      <Comment>服务结束时间</Comment>
+      <Position>36</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="796" parent="316" name="real_serve_start_time">
+      <Comment>实际服务开始时间</Comment>
+      <Position>37</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="797" parent="316" name="real_serve_end_time">
+      <Comment>实际服务结束时间</Comment>
+      <Position>38</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="798" parent="316" name="serve_before_imgs">
+      <Comment>服务开始图片</Comment>
+      <Position>39</Position>
+      <StoredType>json|0s</StoredType>
+    </column>
+    <column id="799" parent="316" name="serve_before_illustrate">
+      <Comment>服务开始说明</Comment>
+      <Position>40</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="800" parent="316" name="serve_after_imgs">
+      <Comment>服务完成图片</Comment>
+      <Position>41</Position>
+      <StoredType>json|0s</StoredType>
+    </column>
+    <column id="801" parent="316" name="serve_after_illustrate">
+      <Comment>服务完成说明</Comment>
+      <Position>42</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="802" parent="316" name="payment_timeout">
+      <Comment>支付超时时间，该时间只对待支付有意义</Comment>
+      <Position>43</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="803" parent="316" name="lon">
+      <Comment>经度</Comment>
+      <Position>44</Position>
+      <StoredType>double(10,5 digit)|0s</StoredType>
+    </column>
+    <column id="804" parent="316" name="lat">
+      <Comment>纬度</Comment>
+      <Position>45</Position>
+      <StoredType>double(10,5 digit)|0s</StoredType>
+    </column>
+    <column id="805" parent="316" name="pay_time">
+      <Comment>支付时间</Comment>
+      <Position>46</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="806" parent="316" name="cancel_time">
+      <Comment>取消/被退单时间</Comment>
+      <Position>47</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="807" parent="316" name="cancel_reason">
+      <Comment>取消/被退单原因</Comment>
+      <Position>48</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="808" parent="316" name="year">
+      <Comment>下单年份,格式：yyyy</Comment>
+      <Position>49</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="809" parent="316" name="month">
+      <Comment>下单月份,格式：yyyyMM</Comment>
+      <Position>50</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="810" parent="316" name="day">
+      <Comment>下单所在日,格式：yyyyMMdd</Comment>
+      <Position>51</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="811" parent="316" name="hour">
+      <Comment>下单所在小时，格式：yyyyMMddHH</Comment>
+      <Position>52</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="812" parent="316" name="sort_time">
+      <Comment>排序时间字段</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>53</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="813" parent="316" name="update_time">
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <OnUpdate>CURRENT_TIMESTAMP</OnUpdate>
+      <Position>54</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="814" parent="316" name="sync">
+      <Position>55</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <index id="815" parent="316" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="816" parent="316" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="817" parent="317" name="id">
+      <Comment>订单id</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="818" parent="317" name="user_id">
+      <Comment>订单所属人</Comment>
+      <NotNull>1</NotNull>
+      <Position>2</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="819" parent="317" name="serve_type_id">
+      <Comment>服务类型id</Comment>
+      <Position>3</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="820" parent="317" name="serve_type_name">
+      <Comment>服务类型名称</Comment>
+      <Position>4</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="821" parent="317" name="serve_item_id">
+      <Comment>服务项id</Comment>
+      <NotNull>1</NotNull>
+      <Position>5</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="822" parent="317" name="serve_item_name">
+      <Comment>服务项名称</Comment>
+      <Position>6</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="823" parent="317" name="serve_item_img">
+      <Comment>服务项图片</Comment>
+      <Position>7</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="824" parent="317" name="unit">
+      <Comment>服务单位</Comment>
+      <Position>8</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="825" parent="317" name="serve_id">
+      <Comment>服务id</Comment>
+      <NotNull>1</NotNull>
+      <Position>9</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="826" parent="317" name="orders_status">
+      <Comment>订单状态，0：待支付，100：派单中，200：待服务，300：服务中，500：订单完成，600：已取消，700：已关闭</Comment>
+      <NotNull>1</NotNull>
+      <Position>10</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="827" parent="317" name="pay_status">
+      <Comment>支付状态，2：待支付，4：支付成功</Comment>
+      <Position>11</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="828" parent="317" name="refund_status">
+      <Comment>退款状态 1退款中 2退款成功 3退款失败</Comment>
+      <Position>12</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="829" parent="317" name="price">
+      <Comment>单价</Comment>
+      <NotNull>1</NotNull>
+      <Position>13</Position>
+      <StoredType>decimal(10,2 digit)|0s</StoredType>
+    </column>
+    <column id="830" parent="317" name="pur_num">
+      <Comment>购买数量</Comment>
+      <DefaultExpression>1</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>14</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="831" parent="317" name="total_amount">
+      <Comment>订单总金额</Comment>
+      <NotNull>1</NotNull>
+      <Position>15</Position>
+      <StoredType>decimal(10,2 digit)|0s</StoredType>
+    </column>
+    <column id="832" parent="317" name="real_pay_amount">
+      <Comment>实际支付金额</Comment>
+      <NotNull>1</NotNull>
+      <Position>16</Position>
+      <StoredType>decimal(10,2 digit)|0s</StoredType>
+    </column>
+    <column id="833" parent="317" name="discount_amount">
+      <Comment>优惠金额</Comment>
+      <NotNull>1</NotNull>
+      <Position>17</Position>
+      <StoredType>decimal(10,2 digit)|0s</StoredType>
+    </column>
+    <column id="834" parent="317" name="city_code">
+      <Comment>城市编码</Comment>
+      <NotNull>1</NotNull>
+      <Position>18</Position>
+      <StoredType>varchar(20)|0s</StoredType>
+    </column>
+    <column id="835" parent="317" name="serve_address">
+      <Comment>服务详细地址</Comment>
+      <NotNull>1</NotNull>
+      <Position>19</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="836" parent="317" name="contacts_phone">
+      <Comment>联系人手机号</Comment>
+      <NotNull>1</NotNull>
+      <Position>20</Position>
+      <StoredType>varchar(20)|0s</StoredType>
+    </column>
+    <column id="837" parent="317" name="contacts_name">
+      <Comment>联系人姓名</Comment>
+      <NotNull>1</NotNull>
+      <Position>21</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="838" parent="317" name="serve_start_time">
+      <Comment>服务开始时间</Comment>
+      <NotNull>1</NotNull>
+      <Position>22</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="839" parent="317" name="pay_time">
+      <Comment>支付时间</Comment>
+      <Position>23</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="840" parent="317" name="evaluation_time">
+      <Comment>评价时间</Comment>
+      <Position>24</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="841" parent="317" name="evaluation_status">
+      <Comment>评价状态 0:未评价  1:已评价</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>25</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="842" parent="317" name="trading_order_no">
+      <Comment>支付服务交易单号</Comment>
+      <Position>26</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="843" parent="317" name="refund_no">
+      <Comment>支付服务退款单号</Comment>
+      <Position>27</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="844" parent="317" name="refund_id">
+      <Comment>第三方支付的退款单号</Comment>
+      <Position>28</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="845" parent="317" name="trading_channel">
+      <Comment>支付渠道</Comment>
+      <Position>29</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="846" parent="317" name="real_serve_end_time">
+      <Comment>实际服务完成时间</Comment>
+      <Position>30</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="847" parent="317" name="create_time">
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>31</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="848" parent="317" name="update_time">
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <NotNull>1</NotNull>
+      <OnUpdate>CURRENT_TIMESTAMP</OnUpdate>
+      <Position>32</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="849" parent="317" name="cancel_reason">
+      <Position>33</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="850" parent="317" name="location">
+      <Comment>经纬度</Comment>
+      <Position>34</Position>
+      <StoredType>varchar(100)|0s</StoredType>
+    </column>
+    <index id="851" parent="317" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="852" parent="317" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="853" parent="318" name="id">
+      <Comment>订单id</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="854" parent="318" name="orders_code">
+      <Comment>订单id</Comment>
+      <Position>2</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="855" parent="318" name="city_code">
+      <Comment>城市编码</Comment>
+      <DefaultExpression>&apos;&apos;</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>3</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="856" parent="318" name="serve_type_id">
+      <Comment>服务分类id</Comment>
+      <Position>4</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="857" parent="318" name="serve_item_name">
+      <Comment>服务名称</Comment>
+      <NotNull>1</NotNull>
+      <Position>5</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="858" parent="318" name="serve_type_name">
+      <Comment>服务分类名称</Comment>
+      <NotNull>1</NotNull>
+      <Position>6</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="859" parent="318" name="serve_item_id">
+      <Comment>服务项id</Comment>
+      <Position>7</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="860" parent="318" name="serve_address">
+      <Comment>服务地址</Comment>
+      <NotNull>1</NotNull>
+      <Position>8</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="861" parent="318" name="serve_item_img">
+      <Comment>服务项目图片</Comment>
+      <NotNull>1</NotNull>
+      <Position>9</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="862" parent="318" name="orders_amount">
+      <Comment>订单金额</Comment>
+      <Position>10</Position>
+      <StoredType>decimal(10,2 digit)|0s</StoredType>
+    </column>
+    <column id="863" parent="318" name="serve_start_time">
+      <Comment>服务开始时间</Comment>
+      <NotNull>1</NotNull>
+      <Position>11</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="864" parent="318" name="lon">
+      <Comment>经度</Comment>
+      <Position>12</Position>
+      <StoredType>double(10,5 digit)|0s</StoredType>
+    </column>
+    <column id="865" parent="318" name="lat">
+      <Comment>纬度</Comment>
+      <Position>13</Position>
+      <StoredType>double(10,5 digit)|0s</StoredType>
+    </column>
+    <column id="866" parent="318" name="pur_num">
+      <Comment>服务数量</Comment>
+      <NotNull>1</NotNull>
+      <Position>14</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="867" parent="318" name="is_transfer_manual">
+      <Comment>是否转人工</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <Position>15</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="868" parent="318" name="create_time">
+      <Comment>创建时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <Position>16</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="869" parent="318" name="update_time">
+      <Comment>更新时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <OnUpdate>CURRENT_TIMESTAMP</OnUpdate>
+      <Position>17</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <index id="870" parent="318" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="871" parent="318" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="872" parent="319" name="id">
+      <Comment>订单id</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="873" parent="319" name="trading_order_no">
+      <Comment>支付服务交易单号</Comment>
+      <Position>2</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="874" parent="319" name="real_pay_amount">
+      <Comment>实付金额</Comment>
+      <Position>3</Position>
+      <StoredType>decimal(10,2 digit)|0s</StoredType>
+    </column>
+    <column id="875" parent="319" name="create_time">
+      <Comment>创建时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <Position>4</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <index id="876" parent="319" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="877" parent="319" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="878" parent="320" name="id">
+      <Comment>订单id</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="879" parent="320" name="city_code">
+      <Comment>城市编码</Comment>
+      <DefaultExpression>&apos;&apos;</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>2</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="880" parent="320" name="serve_type_id">
+      <Comment>服务分类id</Comment>
+      <Position>3</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="881" parent="320" name="serve_item_name">
+      <Comment>服务名称</Comment>
+      <NotNull>1</NotNull>
+      <Position>4</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="882" parent="320" name="serve_type_name">
+      <Comment>服务分类名称</Comment>
+      <NotNull>1</NotNull>
+      <Position>5</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="883" parent="320" name="serve_item_id">
+      <Comment>服务项id</Comment>
+      <Position>6</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="884" parent="320" name="serve_address">
+      <Comment>服务地址</Comment>
+      <NotNull>1</NotNull>
+      <Position>7</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="885" parent="320" name="serve_item_img">
+      <Comment>服务项目图片</Comment>
+      <NotNull>1</NotNull>
+      <Position>8</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="886" parent="320" name="orders_amount">
+      <Comment>订单总金额</Comment>
+      <Position>9</Position>
+      <StoredType>decimal(10,2 digit)|0s</StoredType>
+    </column>
+    <column id="887" parent="320" name="serve_start_time">
+      <Comment>服务开始时间</Comment>
+      <NotNull>1</NotNull>
+      <Position>10</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="888" parent="320" name="pay_success_time">
+      <Comment>订单支付成功时间，用于计算是否进入派单</Comment>
+      <Position>11</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="889" parent="320" name="lon">
+      <Comment>经度</Comment>
+      <Position>12</Position>
+      <StoredType>double(10,5 digit)|0s</StoredType>
+    </column>
+    <column id="890" parent="320" name="lat">
+      <Comment>纬度</Comment>
+      <Position>13</Position>
+      <StoredType>double(10,5 digit)|0s</StoredType>
+    </column>
+    <column id="891" parent="320" name="pur_num">
+      <Comment>服务数量</Comment>
+      <NotNull>1</NotNull>
+      <Position>14</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="892" parent="320" name="is_time_out">
+      <Comment>抢单是否超时</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <Position>15</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="893" parent="320" name="sort_by">
+      <Comment>抢单列表排序字段</Comment>
+      <Position>16</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="894" parent="320" name="create_time">
+      <Comment>创建时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <Position>17</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="895" parent="320" name="update_time">
+      <Comment>更新时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <OnUpdate>CURRENT_TIMESTAMP</OnUpdate>
+      <Position>18</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <index id="896" parent="320" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <index id="897" parent="320" name="sort_by_index">
+      <ColNames>sort_by</ColNames>
+      <Type>btree</Type>
+    </index>
+    <key id="898" parent="320" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="899" parent="321" name="id">
+      <Comment>任务id</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="900" parent="321" name="user_id">
+      <Comment>属于哪个用户</Comment>
+      <Position>2</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="901" parent="321" name="serve_provider_id">
+      <Comment>服务人员或服务机构id</Comment>
+      <NotNull>1</NotNull>
+      <Position>3</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="902" parent="321" name="serve_provider_type">
+      <Comment>服务者类型，2：服务端服务，3：机构端服务</Comment>
+      <Position>4</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="903" parent="321" name="institution_staff_id">
+      <Comment>机构服务人员id</Comment>
+      <Position>5</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="904" parent="321" name="orders_id">
+      <Comment>订单id</Comment>
+      <NotNull>1</NotNull>
+      <Position>6</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="905" parent="321" name="orders_origin_type">
+      <Comment>订单来源类型，1：抢单，2：派单</Comment>
+      <NotNull>1</NotNull>
+      <Position>7</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="906" parent="321" name="city_code">
+      <Comment>城市编码</Comment>
+      <NotNull>1</NotNull>
+      <Position>8</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="907" parent="321" name="serve_type_id">
+      <Comment>服务分类id</Comment>
+      <NotNull>1</NotNull>
+      <Position>9</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="908" parent="321" name="serve_start_time">
+      <Comment>预约时间</Comment>
+      <Position>10</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="909" parent="321" name="serve_item_id">
+      <Comment>服务项id</Comment>
+      <NotNull>1</NotNull>
+      <Position>11</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="910" parent="321" name="serve_status">
+      <Comment>任务状态</Comment>
+      <NotNull>1</NotNull>
+      <Position>12</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="911" parent="321" name="settlement_status">
+      <Comment>结算状态，0：不可结算，1：待结算，2：结算完成</Comment>
+      <DefaultExpression>0</DefaultExpression>
+      <NotNull>1</NotNull>
+      <Position>13</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="912" parent="321" name="real_serve_start_time">
+      <Comment>实际服务开始时间</Comment>
+      <Position>14</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="913" parent="321" name="real_serve_end_time">
+      <Comment>实际服务完结时间</Comment>
+      <Position>15</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="914" parent="321" name="serve_before_imgs">
+      <Comment>服务前照片</Comment>
+      <Position>16</Position>
+      <StoredType>json|0s</StoredType>
+    </column>
+    <column id="915" parent="321" name="serve_after_imgs">
+      <Comment>服务后照片</Comment>
+      <Position>17</Position>
+      <StoredType>json|0s</StoredType>
+    </column>
+    <column id="916" parent="321" name="serve_item_img">
+      <Position>18</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="917" parent="321" name="serve_before_illustrate">
+      <Comment>服务前说明</Comment>
+      <Position>19</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="918" parent="321" name="serve_after_illustrate">
+      <Comment>服务后说明</Comment>
+      <Position>20</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="919" parent="321" name="cancel_time">
+      <Comment>取消时间,可以是退单，可以是取消时间</Comment>
+      <Position>21</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="920" parent="321" name="orders_amount">
+      <Comment>订单金额</Comment>
+      <Position>22</Position>
+      <StoredType>decimal(10,2 digit)|0s</StoredType>
+    </column>
+    <column id="921" parent="321" name="pur_num">
+      <Comment>购买数量</Comment>
+      <Position>23</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="922" parent="321" name="create_time">
+      <Comment>创建时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <Position>24</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="923" parent="321" name="update_time">
+      <Comment>更新时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <OnUpdate>CURRENT_TIMESTAMP</OnUpdate>
+      <Position>25</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="924" parent="321" name="sort_by">
+      <Comment>排序字段（serve_start_time（秒级时间戳）+订单id（后6位））</Comment>
+      <Position>26</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="925" parent="321" name="display">
+      <Comment>服务端/机构端是否展示，1：展示，0：隐藏</Comment>
+      <DefaultExpression>1</DefaultExpression>
+      <Position>27</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="926" parent="321" name="update_by">
+      <Comment>更新人</Comment>
+      <Position>28</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <index id="927" parent="321" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="928" parent="321" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="929" parent="322" name="id">
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="930" parent="322" name="serve_times">
+      <Comment>服务时间段</Comment>
+      <Position>2</Position>
+      <StoredType>json|0s</StoredType>
+    </column>
+    <column id="931" parent="322" name="acceptance_num">
+      <Comment>接单数</Comment>
+      <Position>3</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <index id="932" parent="322" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="933" parent="322" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="934" parent="323" name="id">
+      <Comment>主键</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="935" parent="323" name="trading_order_no">
+      <Comment>交易系统订单号【对于三方来说：商户订单】</Comment>
+      <NotNull>1</NotNull>
+      <Position>2</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="936" parent="323" name="product_order_no">
+      <Comment>业务系统订单号</Comment>
+      <NotNull>1</NotNull>
+      <Position>3</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="937" parent="323" name="refund_no">
+      <Comment>本次退款订单号</Comment>
+      <NotNull>1</NotNull>
+      <Position>4</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="938" parent="323" name="refund_id">
+      <Comment>第三方支付的退款单号</Comment>
+      <Position>5</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="939" parent="323" name="trading_channel">
+      <Comment>退款渠道【支付宝、微信、现金】</Comment>
+      <NotNull>1</NotNull>
+      <Position>6</Position>
+      <StoredType>varchar(32)|0s</StoredType>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </column>
+    <column id="940" parent="323" name="refund_status">
+      <Comment>退款状态：1-退款中，2-成功, 3-失败</Comment>
+      <NotNull>1</NotNull>
+      <Position>7</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="941" parent="323" name="refund_code">
+      <Comment>返回编码</Comment>
+      <Position>8</Position>
+      <StoredType>varchar(80)|0s</StoredType>
+      <CollationName>utf8_general_ci</CollationName>
+    </column>
+    <column id="942" parent="323" name="refund_msg">
+      <Comment>返回信息</Comment>
+      <Position>9</Position>
+      <StoredType>text|0s</StoredType>
+      <CollationName>utf8_general_ci</CollationName>
+    </column>
+    <column id="943" parent="323" name="memo">
+      <Comment>备注【订单门店，桌台信息】</Comment>
+      <Position>10</Position>
+      <StoredType>varchar(150)|0s</StoredType>
+      <CollationName>utf8_general_ci</CollationName>
+    </column>
+    <column id="944" parent="323" name="refund_amount">
+      <Comment>本次退款金额</Comment>
+      <NotNull>1</NotNull>
+      <Position>11</Position>
+      <StoredType>decimal(12,2 digit)|0s</StoredType>
+    </column>
+    <column id="945" parent="323" name="total">
+      <Comment>原订单金额</Comment>
+      <NotNull>1</NotNull>
+      <Position>12</Position>
+      <StoredType>decimal(12,2 digit)|0s</StoredType>
+    </column>
+    <column id="946" parent="323" name="create_time">
+      <Comment>创建时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <Position>13</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="947" parent="323" name="update_time">
+      <Comment>更新时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <OnUpdate>CURRENT_TIMESTAMP</OnUpdate>
+      <Position>14</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <index id="948" parent="323" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <index id="949" parent="323" name="refund_no">
+      <ColNames>refund_no</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <index id="950" parent="323" name="trading_order_no">
+      <ColNames>trading_order_no</ColNames>
+      <Type>btree</Type>
+    </index>
+    <index id="951" parent="323" name="created">
+      <ColNames>create_time</ColNames>
+      <Type>btree</Type>
+    </index>
+    <key id="952" parent="323" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <key id="953" parent="323" name="refund_no">
+      <UnderlyingIndexName>refund_no</UnderlyingIndexName>
+    </key>
+    <column id="954" parent="324" name="id">
+      <Comment>主键</Comment>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="955" parent="324" name="product_order_no">
+      <Comment>业务系统订单号</Comment>
+      <NotNull>1</NotNull>
+      <Position>2</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="956" parent="324" name="trading_order_no">
+      <Comment>交易系统订单号【对于三方来说：商户订单】</Comment>
+      <NotNull>1</NotNull>
+      <Position>3</Position>
+      <StoredType>bigint|0s</StoredType>
+    </column>
+    <column id="957" parent="324" name="transaction_id">
+      <Comment>第三方支付交易号</Comment>
+      <Position>4</Position>
+      <StoredType>varchar(50)|0s</StoredType>
+    </column>
+    <column id="958" parent="324" name="trading_channel">
+      <Comment>支付渠道【支付宝、微信】</Comment>
+      <NotNull>1</NotNull>
+      <Position>5</Position>
+      <StoredType>varchar(32)|0s</StoredType>
+      <CollationName>utf8mb4_0900_ai_ci</CollationName>
+    </column>
+    <column id="959" parent="324" name="trading_type">
+      <Comment>交易方式 native jsapi</Comment>
+      <NotNull>1</NotNull>
+      <Position>6</Position>
+      <StoredType>varchar(22)|0s</StoredType>
+    </column>
+    <column id="960" parent="324" name="trading_state">
+      <Comment>交易单状态【1-待付款,2-付款中,3-付款失败,4-已结算,5-取消订单】</Comment>
+      <NotNull>1</NotNull>
+      <Position>7</Position>
+      <StoredType>int|0s</StoredType>
+    </column>
+    <column id="961" parent="324" name="trading_amount">
+      <Comment>交易金额，单位：元</Comment>
+      <NotNull>1</NotNull>
+      <Position>8</Position>
+      <StoredType>decimal(22,2 digit)|0s</StoredType>
+    </column>
+    <column id="962" parent="324" name="memo">
+      <Comment>备注</Comment>
+      <Position>9</Position>
+      <StoredType>varchar(150)|0s</StoredType>
+    </column>
+    <column id="963" parent="324" name="trade_state_desc">
+      <Comment>支付通知返回的失败原因</Comment>
+      <Position>10</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="964" parent="324" name="create_time">
+      <Comment>创建时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <Position>11</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <column id="965" parent="324" name="update_time">
+      <Comment>更新时间</Comment>
+      <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
+      <OnUpdate>CURRENT_TIMESTAMP</OnUpdate>
+      <Position>12</Position>
+      <StoredType>datetime|0s</StoredType>
+    </column>
+    <index id="966" parent="324" name="PRIMARY">
+      <ColNames>id</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <index id="967" parent="324" name="trading_order_no">
+      <ColNames>trading_order_no</ColNames>
+      <Comment>支付订单号</Comment>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <index id="968" parent="324" name="index_order_id">
+      <ColNames>product_order_no</ColNames>
+      <Type>btree</Type>
+    </index>
+    <key id="969" parent="324" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <key id="970" parent="324" name="trading_order_no">
+      <UnderlyingIndexName>trading_order_no</UnderlyingIndexName>
+    </key>
+  </database-model>
+</dataSource>
